@@ -1,0 +1,1087 @@
+<!DOCTYPE html><html lang="vi" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHILL ĐÀ LẠT — Website Du Lịch Đà Lạt Hoàn Chỉnh</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'pastel-green': '#A8D5BA',
+        'jade-mist': '#4FB39A',
+        'sunlit-yellow': '#F9E79F',
+        'warm-gold': '#E7C268',
+        'success': '#1F6E58',
+        'warning': '#B87A14',
+        'light-primary': '#005541',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F6E58',
+        'light-on-primary-container': '#A2EDD1',
+        'light-secondary': '#006B58',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8FF2D7',
+        'light-on-secondary-container': '#00705C',
+        'light-tertiary': '#5E4700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEFD1',
+        'light-on-tertiary-container': '#5A4400',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F3',
+        'light-on-background': '#1B1C19',
+        'light-surface': '#FBF9F3',
+        'light-surface-dim': '#DCDAD4',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3EE',
+        'light-surface-container': '#F0EEE8',
+        'light-surface-container-high': '#EAE8E2',
+        'light-surface-container-highest': '#E4E2DD',
+        'light-on-surface': '#1B1C19',
+        'light-surface-variant': '#DAE5DF',
+        'light-on-surface-variant': '#3F4944',
+        'light-outline': '#6F7974',
+        'light-outline-variant': '#BEC9C3',
+        'light-inverse-surface': '#30312D',
+        'light-inverse-on-surface': '#F2F1EB',
+        'light-inverse-primary': '#8AD5BA',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#8AD5BA',
+        'dark-on-primary': '#00382A',
+        'dark-primary-container': '#1F6E58',
+        'dark-on-primary-container': '#A2EDD1',
+        'dark-secondary': '#75D8BE',
+        'dark-on-secondary': '#00382D',
+        'dark-secondary-container': '#00816B',
+        'dark-on-secondary-container': '#E1FFF4',
+        'dark-tertiary': '#E7C268',
+        'dark-on-tertiary': '#3E2E00',
+        'dark-tertiary-container': '#7A5E0A',
+        'dark-on-tertiary-container': '#FFDA83',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131410',
+        'dark-on-background': '#E4E2DD',
+        'dark-surface': '#131410',
+        'dark-surface-dim': '#131410',
+        'dark-surface-bright': '#393936',
+        'dark-surface-container-lowest': '#0E0F0B',
+        'dark-surface-container-low': '#1B1C19',
+        'dark-surface-container': '#1F201C',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353531',
+        'dark-on-surface': '#E4E2DD',
+        'dark-surface-variant': '#3F4944',
+        'dark-on-surface-variant': '#BEC9C3',
+        'dark-outline': '#89938E',
+        'dark-outline-variant': '#3F4944',
+        'dark-inverse-surface': '#E4E2DD',
+        'dark-inverse-on-surface': '#30312D',
+        'dark-inverse-primary': '#1A6A55',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'image-zoom': '450ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-zoom': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- STICKY HEADER (12-ITEM NAVIGATION) -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest/95 border-b border-light-outline-variant shadow-sm">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <button type="button" data-nav="trang-chu" class="flex items-center gap-gutter-sm shrink-0 text-left cursor-pointer">
+          <span class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">forest</span>
+          </span>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary tracking-wide">CHILL ĐÀ LẠT</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Highland Travel &amp; Nature</span>
+          </div>
+        </button>
+
+        <nav aria-label="Điều hướng chính" class="hidden lg:flex items-center gap-gutter-lg">
+          <button type="button" data-nav="trang-chu" class="nav-link font-label text-label-lg text-light-primary border-b-2 border-light-primary py-gutter-xs cursor-pointer">Trang chủ</button>
+          <div class="relative group">
+            <button type="button" data-nav="kham-pha" class="nav-link inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary py-gutter-xs cursor-pointer">
+              <span>Khám phá Đà Lạt</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+            </button>
+            <div class="hidden group-hover:block absolute left-0 top-full pt-gutter-xs w-60 z-50">
+              <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant shadow-lg py-gutter-sm flex flex-col text-left">
+                <button type="button" data-nav="kham-pha" data-section="tong-quan" class="px-gutter-md py-gutter-sm text-left font-body text-body-md text-light-on-surface hover:bg-light-surface-variant">Tổng quan về Đà Lạt</button>
+                <button type="button" data-nav="kham-pha" data-section="dia-diem" class="px-gutter-md py-gutter-sm text-left font-body text-body-md text-light-on-surface hover:bg-light-surface-variant">Địa điểm tham quan</button>
+                <button type="button" data-nav="kham-pha" data-section="van-hoa" class="px-gutter-md py-gutter-sm text-left font-body text-body-md text-light-on-surface hover:bg-light-surface-variant">Văn hóa và đời sống</button>
+                <button type="button" data-nav="kham-pha" data-section="am-thuc" class="px-gutter-md py-gutter-sm text-left font-body text-body-md text-light-on-surface hover:bg-light-surface-variant">Ẩm thực và đặc sản</button>
+                <button type="button" data-nav="kham-pha" data-section="cam-nang" class="px-gutter-md py-gutter-sm text-left font-body text-body-md text-light-on-surface hover:bg-light-surface-variant">Cẩm nang du lịch</button>
+                <button type="button" data-nav="kham-pha" data-section="dich-vu" class="px-gutter-md py-gutter-sm text-left font-body text-body-md text-light-on-surface hover:bg-light-surface-variant">Dịch vụ du lịch</button>
+              </div>
+            </div>
+          </div>
+          <button type="button" data-nav="tour-du-lich" class="nav-link font-label text-label-lg text-light-on-surface hover:text-light-primary py-gutter-xs cursor-pointer">Tour du lịch</button>
+          <button type="button" data-nav="dat-tour" class="nav-link font-label text-label-lg text-light-on-surface hover:text-light-primary py-gutter-xs cursor-pointer">Đặt tour</button>
+          <button type="button" data-nav="khao-sat" class="nav-link font-label text-label-lg text-light-on-surface hover:text-light-primary py-gutter-xs cursor-pointer">Khảo sát du lịch</button>
+          <button type="button" data-nav="lien-he" class="nav-link font-label text-label-lg text-light-on-surface hover:text-light-primary py-gutter-xs cursor-pointer">Liên hệ</button>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" data-nav="dat-tour" class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change cursor-pointer">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Đặt tour ngay</span>
+          </button>
+          <button id="mobile-menu-btn" type="button" aria-label="Mở menu điều hướng" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant text-light-on-surface">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- MOBILE DRAWER (ALL 12 ITEMS) -->
+      <div id="mobile-menu" class="hidden lg:hidden bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-md py-gutter-md">
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" data-nav="trang-chu" class="px-gutter-sm py-gutter-xs rounded-md text-left font-label text-label-md text-light-primary bg-light-surface-variant">Trang chủ</button>
+          <button type="button" data-nav="kham-pha" class="px-gutter-sm py-gutter-xs rounded-md text-left font-label text-label-md text-light-on-surface">Khám phá Đà Lạt</button>
+          <button type="button" data-nav="kham-pha" data-section="tong-quan" class="px-gutter-sm py-gutter-xs rounded-md text-left font-body text-body-md text-light-on-surface-variant">Tổng quan về Đà Lạt</button>
+          <button type="button" data-nav="kham-pha" data-section="dia-diem" class="px-gutter-sm py-gutter-xs rounded-md text-left font-body text-body-md text-light-on-surface-variant">Địa điểm tham quan</button>
+          <button type="button" data-nav="kham-pha" data-section="van-hoa" class="px-gutter-sm py-gutter-xs rounded-md text-left font-body text-body-md text-light-on-surface-variant">Văn hóa và đời sống</button>
+          <button type="button" data-nav="kham-pha" data-section="am-thuc" class="px-gutter-sm py-gutter-xs rounded-md text-left font-body text-body-md text-light-on-surface-variant">Ẩm thực và đặc sản</button>
+          <button type="button" data-nav="kham-pha" data-section="cam-nang" class="px-gutter-sm py-gutter-xs rounded-md text-left font-body text-body-md text-light-on-surface-variant">Cẩm nang du lịch</button>
+          <button type="button" data-nav="kham-pha" data-section="dich-vu" class="px-gutter-sm py-gutter-xs rounded-md text-left font-body text-body-md text-light-on-surface-variant">Dịch vụ du lịch</button>
+          <button type="button" data-nav="tour-du-lich" class="px-gutter-sm py-gutter-xs rounded-md text-left font-label text-label-md text-light-on-surface">Tour du lịch</button>
+          <button type="button" data-nav="dat-tour" class="px-gutter-sm py-gutter-xs rounded-md text-left font-label text-label-md text-light-on-surface">Đặt tour</button>
+          <button type="button" data-nav="khao-sat" class="px-gutter-sm py-gutter-xs rounded-md text-left font-label text-label-md text-light-on-surface">Khảo sát du lịch</button>
+          <button type="button" data-nav="lien-he" class="px-gutter-sm py-gutter-xs rounded-md text-left font-label text-label-md text-light-on-surface">Liên hệ</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- ==================== PAGE 1: TRANG CHỦ ==================== -->
+      <div id="page-trang-chu" class="page-panel">
+        <!-- HERO BANNER -->
+        <section class="relative w-full min-h-[560px] lg:min-h-[640px] flex items-center overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB1DWy0wYWBTn6iqEzjBL6rb5BmyEHkz7JVH1xjYzZocnbi2o4lvHESaTrHQ9uL0XBYVZ5ypZEPjacGxY_-yrN-i7ash4TMypiUDYlu4wUhc7D3L0po8vWbjnSCbkgYZoXpvWyJu3UVfkesrh2R3n54tXIT_BMLia9yRKDE4iPv00O3DcMqmqQBVtKvVjvCdA0P9_xQaYyH-ZMvZSIRjHfQErJaE_eN_cl71pbW2vS8QSA0H77MLhw4bAh_" alt="Biển mây trắng bồng bềnh trên rừng thông Đà Lạt lúc bình minh" class="absolute inset-0 w-full h-full object-cover" onerror="this.onerror=null;this.src=&#39;../../images/dalat_survey_bg.jpg&#39;;">
+          <div class="absolute inset-0 bg-gradient-to-r from-light-scrim/80 via-light-scrim/50 to-light-scrim/25"></div>
+          <div class="relative z-10 max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section-lg w-full">
+            <div class="max-w-2xl flex flex-col gap-gutter-lg">
+              <span class="inline-flex items-center gap-gutter-xs self-start px-gutter-md py-gutter-xs rounded-full bg-sunlit-yellow text-light-tertiary font-label text-label-md">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">wb_twilight</span>
+                <span>CHILL ĐÀ LẠT • Du lịch Cao Nguyên</span>
+              </span>
+              <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile lg:text-display-lg text-light-on-primary text-balance">
+                ĐÀ LẠT – CHẠM VÀO MIỀN MÂY TRẮNG
+              </h1>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-surface-container-low text-pretty">
+                Khám phá vẻ đẹp thiên nhiên, tận hưởng những hành trình đáng nhớ.
+              </p>
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                <button type="button" data-nav="tour-du-lich" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change cursor-pointer">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">explore</span>
+                  <span class="font-label text-label-lg">Khám phá tour</span>
+                </button>
+                <button type="button" data-nav="kham-pha" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-surface-container-lowest/95 text-light-primary hover:bg-pastel-green transition-colors duration-state-change cursor-pointer">
+                  <span class="font-label text-label-lg">Tìm hiểu Đà Lạt</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- A. GIỚI THIỆU ĐÀ LẠT -->
+        <section class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-6 rounded-xl overflow-hidden shadow-md aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxjjSinqqeEmdBs2M1C6QmCAF3rgnCLvEm26fuzlzaHz00fS7C3i0-dL8BrPZGHYC3yMvOI4J2Q4fdbHt_jtJ23BYrivYrUsOPCO-MRVa7VnrHuwuRhr4JUwLZNgaAaC2KZNGO3apC23sBrwEVSTnzhmbEperJVCDr2Gp5dOlMnndmpgzE8gM-wm4bVv0ADx4-SjmpvXFEkDx4_7py56RNhbWbikQEf9B-aBJeYxosuq4rFyT57rkOow" alt="Hồ Xuân Hương bình yên giữa rừng thông Đà Lạt" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-image-zoom">
+            </div>
+            <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md text-light-secondary uppercase tracking-wider">Thành phố ngàn hoa</span>
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">Nơi sương mù ôm ấp những đồi thông xanh</h2>
+                <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+                  Nằm ở độ cao 1.500 mét trên cao nguyên Lâm Viên, Đà Lạt mang khí hậu ôn hòa quanh năm, những rừng thông bạt ngàn, hồ nước tĩnh lặng và nhịp sống chậm rãi đầy chất thơ.
+                </p>
+              </div>
+              <div class="grid grid-cols-3 gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="aspect-square rounded-lg overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDRlN30bgFwcrAKibf_LW_wCseUsVmDnKzQr9fLFYSJjAlHeppzfG4lmJZZ3kpgT1B-7Z_uMwKWsIcqV45uq1ReM9rzTN7YUGQR27Akg_GfloNVQuWDdDi7PccWo3bChqZUfI3pPzpB_w72HS5RifeVhnlTRoYogA_bWCRGm7uPyiJr0J_LbwFZ8ebzgpq9bbS_Nf0RMtTKZMkKECEhE_Tbmh3yMyCqwy2FTu8Qjhj4jIKvaHbx-1SIK_c1" alt="Thiên nhiên đồi chè" loading="lazy" class="w-full h-full object-cover"></div>
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Thiên nhiên</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="aspect-square rounded-lg overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrAC06MjuQvGS7kekbd-A5dN4NbtUjeTnrmTBWhYOzgS9fP3bxGj_Q0qqURT8C2thmBJFN-vtZt6uHzMxCjNKn9mqaCmxR1t8B6QWaNapes4sjgkwYQZoeRHKU4aF-dKhbUR82l9hEz2jW2rdq2k5P1STJTyto5tNE7jkvgOPhSho8b7g5zc6M9GX65shTR2p8Y_avRvVDOPvR1ewGPU22kjoR_87RsokwE9bNsuYcyubSMUGmD148k1PGvpwQZouQ" alt="Kiến trúc cổ" loading="lazy" class="w-full h-full object-cover"></div>
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Kiến trúc cổ</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="aspect-square rounded-lg overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrA3HGVnDPZYCcnuieiGReFDpFkmqForp1Y5MCvFcUWw2dDo4kiMstEjtJldqik3RmoXrxMZuJ6EQFD-QehoEwmlUn4jSLpvFkGHoUAWVuRro5cX2J6mukHrdvSh5XixYhogsaqzAe37CWMHxMi4y_YAh0l5Y_M1cPgmF86NPvID1CRhF00sdTmXialDRrEphitrKi-5HVc-zZOZJ-3AwxzJ00iSaEOpArzjSTN4457hb-9FOxfsOzBEkw" alt="Cuộc sống" loading="lazy" class="w-full h-full object-cover"></div>
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Cuộc sống</span>
+                </div>
+              </div>
+              <div>
+                <button type="button" data-nav="kham-pha" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-surface-variant text-light-on-surface-variant hover:bg-pastel-green transition-colors cursor-pointer">
+                  <span class="font-label text-label-lg">Khám phá thành phố</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- B. NHỮNG ĐỊA ĐIỂM NỔI BẬT -->
+        <section class="bg-light-surface-container-low py-section-lg">
+          <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+              <div>
+                <span class="font-label text-label-md text-light-secondary uppercase tracking-wider">Điểm đến biểu tượng</span>
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Những địa điểm nổi bật</h2>
+              </div>
+              <button type="button" data-nav="kham-pha" data-section="dia-diem" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline cursor-pointer">
+                <span>Xem tất cả 10 địa điểm</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+            <div id="home-places-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch"></div>
+          </div>
+        </section>
+
+        <!-- C. TOUR ĐƯỢC YÊU THÍCH -->
+        <section class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div>
+              <span class="font-label text-label-md text-light-secondary uppercase tracking-wider">Hành trình gợi ý (Giá minh họa)</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Tour được yêu thích</h2>
+            </div>
+            <button type="button" data-nav="tour-du-lich" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline cursor-pointer">
+              <span>Tìm kiếm &amp; lọc tất cả tour</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+          <div id="home-tours-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch"></div>
+        </section>
+
+        <!-- D. THƯ VIỆN ẢNH "ĐÀ LẠT QUA NHỮNG KHUNG HÌNH" (MASONRY + LIGHTBOX) -->
+        <section class="bg-light-surface-variant/50 py-section-lg">
+          <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+            <div>
+              <span class="font-label text-label-md text-light-secondary uppercase tracking-wider">Trải nghiệm Đà Lạt</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">ĐÀ LẠT QUA NHỮNG KHUNG HÌNH</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">Nhấn vào từng khung hình để phóng to: săn mây, cắm trại, ngắm hoa, cà phê rừng thông và những con đường đặc trưng.</p>
+            </div>
+            <div class="columns-2 md:columns-3 lg:columns-4 gap-gutter-md space-y-gutter-md">
+              <figure class="break-inside-avoid rounded-lg overflow-hidden group cursor-pointer gallery-item" data-caption="Săn mây bình minh trên cao nguyên Đà Lạt"><img src="https://lh3.googleusercontent.com/aida/ALJJyrB1DWy0wYWBTn6iqEzjBL6rb5BmyEHkz7JVH1xjYzZocnbi2o4lvHESaTrHQ9uL0XBYVZ5ypZEPjacGxY_-yrN-i7ash4TMypiUDYlu4wUhc7D3L0po8vWbjnSCbkgYZoXpvWyJu3UVfkesrh2R3n54tXIT_BMLia9yRKDE4iPv00O3DcMqmqQBVtKvVjvCdA0P9_xQaYyH-ZMvZSIRjHfQErJaE_eN_cl71pbW2vS8QSA0H77MLhw4bAh_" alt="Săn mây bình minh" loading="lazy" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-image-zoom"><figcaption class="p-gutter-sm bg-light-surface-container-lowest font-label text-label-sm">Săn mây bình minh</figcaption></figure>
+              <figure class="break-inside-avoid rounded-lg overflow-hidden group cursor-pointer gallery-item" data-caption="Cắm trại glamping giữa rừng thông đêm"><img src="https://lh3.googleusercontent.com/aida/ALJJyrA_I4IXSms59TgFzifF9J9S8epA99fLVEkpXivust0cipugAwlztUav3vYp4wN9sy05136Wk7E_4OEg_sywK5EkY0IdDTs-5RLJQAL6-WLKoHGUjO0YRXXGzSp3-46ky6MGbhqDrUEymrJtWta4y-gUTOtBsxOL_uSxGR6SUJAMZxPbmvHqoqK1IRU4PA2w-5YZKY1FUnWZ0r87lfMf0AT2f_ShMFasARxELxfdV2FyP4Q4yiYsxbNI_r7ew_4" alt="Cắm trại rừng thông" loading="lazy" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-image-zoom"><figcaption class="p-gutter-sm bg-light-surface-container-lowest font-label text-label-sm">Cắm trại rừng thông</figcaption></figure>
+              <figure class="break-inside-avoid rounded-lg overflow-hidden group cursor-pointer gallery-item" data-caption="Con đường hoa mai anh đào nở rộ"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDFG19tLZFmUg3IS79L3b790Bc-incdDWi6pbGQGo_YTOfgKQ_pzwfBYo4LbkMxPELhDyxMoaA1NQvBaufu50kxgl2AARRtsS47Y_SVG0U9X0GlgMP_yvf1yos_E2OP8vdeEUMj_4s5kamgSiXlAVVUSIOIVBvn6zrOOAEajXJRvzzuGjU7TuM9zjlo15M94QCuBmreXYp_MCrbk-eyPmBKoq0HNsjWueWBjt5L1IlqBgnE9mcZG6HHGQQTXpuG7CPGff1c" alt="Con đường hoa" loading="lazy" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-image-zoom"><figcaption class="p-gutter-sm bg-light-surface-container-lowest font-label text-label-sm">Con đường hoa</figcaption></figure>
+              <figure class="break-inside-avoid rounded-lg overflow-hidden group cursor-pointer gallery-item" data-caption="Thưởng thức cà phê bên rừng thông sớm"><img src="https://lh3.googleusercontent.com/aida/ALJJyrA3HGVnDPZYCcnuieiGReFDpFkmqForp1Y5MCvFcUWw2dDo4kiMstEjtJldqik3RmoXrxMZuJ6EQFD-QehoEwmlUn4jSLpvFkGHoUAWVuRro5cX2J6mukHrdvSh5XixYhogsaqzAe37CWMHxMi4y_YAh0l5Y_M1cPgmF86NPvID1CRhF00sdTmXialDRrEphitrKi-5HVc-zZOZJ-3AwxzJ00iSaEOpArzjSTN4457hb-9FOxfsOzBEkw" alt="Cà phê rừng thông" loading="lazy" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-image-zoom"><figcaption class="p-gutter-sm bg-light-surface-container-lowest font-label text-label-sm">Cà phê rừng thông</figcaption></figure>
+              <figure class="break-inside-avoid rounded-lg overflow-hidden group cursor-pointer gallery-item" data-caption="Vườn hoa cẩm tú cầu và oải hương"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDzcS1PNjNTcMKx5dXeEoSzCiFWdlcaFtbi6W_QkOI74zQfFCrzdErsxv3wK4GuryOYjkkang-2snJx5PJZvZ2wPNn-lnnheLpj7XpA5J12yMIit4obh1VoJkn2SBDQge4ffn1tgHzCKSYWvp_mB3zLkOXFHjfOiNMhMb4SD69u8IHxjhx65RUyFD0E_1e9yc0yRgDhrYWAmXDFD_qZgP5TaHoGbN-LppuDMei658U8SmhnlXav1o22it3eK4t6" alt="Ngắm hoa bốn mùa" loading="lazy" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-image-zoom"><figcaption class="p-gutter-sm bg-light-surface-container-lowest font-label text-label-sm">Ngắm hoa bốn mùa</figcaption></figure>
+              <figure class="break-inside-avoid rounded-lg overflow-hidden group cursor-pointer gallery-item" data-caption="Đồi chè Cầu Đất xanh mướt"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDRlN30bgFwcrAKibf_LW_wCseUsVmDnKzQr9fLFYSJjAlHeppzfG4lmJZZ3kpgT1B-7Z_uMwKWsIcqV45uq1ReM9rzTN7YUGQR27Akg_GfloNVQuWDdDi7PccWo3bChqZUfI3pPzpB_w72HS5RifeVhnlTRoYogA_bWCRGm7uPyiJr0J_LbwFZ8ebzgpq9bbS_Nf0RMtTKZMkKECEhE_Tbmh3yMyCqwy2FTu8Qjhj4jIKvaHbx-1SIK_c1" alt="Đồi chè Cầu Đất" loading="lazy" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-image-zoom"><figcaption class="p-gutter-sm bg-light-surface-container-lowest font-label text-label-sm">Đồi chè Cầu Đất</figcaption></figure>
+              <figure class="break-inside-avoid rounded-lg overflow-hidden group cursor-pointer gallery-item" data-caption="Hồ Xuân Hương soi bóng liễu rủ"><img src="https://lh3.googleusercontent.com/aida/ALJJyrBxjjSinqqeEmdBs2M1C6QmCAF3rgnCLvEm26fuzlzaHz00fS7C3i0-dL8BrPZGHYC3yMvOI4J2Q4fdbHt_jtJ23BYrivYrUsOPCO-MRVa7VnrHuwuRhr4JUwLZNgaAaC2KZNGO3apC23sBrwEVSTnzhmbEperJVCDr2Gp5dOlMnndmpgzE8gM-wm4bVv0ADx4-SjmpvXFEkDx4_7py56RNhbWbikQEf9B-aBJeYxosuq4rFyT57rkOow" alt="Hồ Xuân Hương" loading="lazy" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-image-zoom"><figcaption class="p-gutter-sm bg-light-surface-container-lowest font-label text-label-sm">Hồ Xuân Hương</figcaption></figure>
+              <figure class="break-inside-avoid rounded-lg overflow-hidden group cursor-pointer gallery-item" data-caption="Chợ đêm Đà Lạt rực rỡ ánh đèn"><img src="https://lh3.googleusercontent.com/aida/ALJJyrBWBwII9VMtQOp2GBWfq1E9NeuuKmQq5TOHlWE2fri5yAcUoLfEVjrh6kE2GKI2P5tEkmjEX5AOkY4s0FnL1nMjqfRfRxBO2ZwKSYfNam3iYDi3z7CEMNUpEHB2_HNkmYJ9cfm31YwT9qVPgMuqeSyoJog_2FeY2uVsymh32Paijrv9b3TCYS4s4yl6uXmglQrlMgWz3U1hsuUmJs214Axq2VnYkIYHGkW09sbPdSpyNuqHX2te19SYxQNWjA" alt="Chợ đêm Đà Lạt" loading="lazy" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-image-zoom"><figcaption class="p-gutter-sm bg-light-surface-container-lowest font-label text-label-sm">Chợ đêm Đà Lạt</figcaption></figure>
+              <figure class="break-inside-avoid rounded-lg overflow-hidden group cursor-pointer gallery-item" data-caption="Kiến trúc cổ Ga Đà Lạt"><img src="https://lh3.googleusercontent.com/aida/ALJJyrAC06MjuQvGS7kekbd-A5dN4NbtUjeTnrmTBWhYOzgS9fP3bxGj_Q0qqURT8C2thmBJFN-vtZt6uHzMxCjNKn9mqaCmxR1t8B6QWaNapes4sjgkwYQZoeRHKU4aF-dKhbUR82l9hEz2jW2rdq2k5P1STJTyto5tNE7jkvgOPhSho8b7g5zc6M9GX65shTR2p8Y_avRvVDOPvR1ewGPU22kjoR_87RsokwE9bNsuYcyubSMUGmD148k1PGvpwQZouQ" alt="Kiến trúc cổ" loading="lazy" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-image-zoom"><figcaption class="p-gutter-sm bg-light-surface-container-lowest font-label text-label-sm">Kiến trúc cổ</figcaption></figure>
+              <figure class="break-inside-avoid rounded-lg overflow-hidden group cursor-pointer gallery-item" data-caption="Vườn dâu tây chín mọng"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDznzm_1tzgUv7wg9pW9cSLDz3B5GY-Xs-trXyUU14X8jYhVbDUFO-skwHNYU3lGfH7KxgGzz4eRpGoPJZa66dBHGx5rDaFrsuvnSE6fwXklaDAJ_9OB8MIKn2oahb7hXM_zHur5Wo52X74-2FNU9zMI_OPkhHRBo9adaZTVD-0htGHOgt5MtjvEfI-2fgiZOj2WRybB-s3dKttJfWyv9UODAtFHW0U3nDbOHejKgwcEyXa2-dTJUIwHBf8AaN1Bls" alt="Hái dâu tại vườn" loading="lazy" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-image-zoom"><figcaption class="p-gutter-sm bg-light-surface-container-lowest font-label text-label-sm">Hái dâu tại vườn</figcaption></figure>
+              <figure class="break-inside-avoid rounded-lg overflow-hidden group cursor-pointer gallery-item" data-caption="Thác Datanla hùng vĩ"><img src="https://lh3.googleusercontent.com/aida/ALJJyrCCQe4aioBkAqTQ-JEA-JR8mPbbsblBJuCqdSaVgWuwa385eReFx4j0XwXBSzEZuMhQzCUuMOskveNqA8ALeSetFUmxTHzmqNanzhfOU4Z2c-zd7KRfanKY1T_rJHqw0S_JiY6VKuzvEOlm594nzuVQYHYs-RN_ewFeqPJHL1ugsGDvDftOcCchyZXkARpo6OQBb1wWCtgctXLPzBTo3UmkvJbx4zY-aR15-86VU_mdBpQ7Or3yCud0qRUu" alt="Thác Datanla" loading="lazy" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-image-zoom"><figcaption class="p-gutter-sm bg-light-surface-container-lowest font-label text-label-sm">Khám phá thác nước</figcaption></figure>
+              <figure class="break-inside-avoid rounded-lg overflow-hidden group cursor-pointer gallery-item" data-caption="Đỉnh Langbiang nhìn toàn cảnh cao nguyên"><img src="https://lh3.googleusercontent.com/aida/ALJJyrANzRe6jIqLepwKBShk-alIXR5El2I_Ai5EOAPx27X6MPHStPi_3cQvYq54ekcxGxolaoQSZgOAKX9Fp_fTNE6TNeh-HQtWpkmBNt6qAwA7GIc1V839Qeq82qGHrqFnmuzJ5nHGkuRlwUU7nBnt3WhaHF7Z_ewiOAAI2ixXmDn81z52ecc5DVSAvQTLP2uVjWp9FwZbXP8VGhEdzxuL0wc4wq66EjJ91HxRvB7RPknwZY2xM_1qvvMoutdejA" alt="Chinh phục Langbiang" loading="lazy" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-image-zoom"><figcaption class="p-gutter-sm bg-light-surface-container-lowest font-label text-label-sm">Chinh phục Langbiang</figcaption></figure>
+            </div>
+          </div>
+        </section>
+
+        <!-- E. ẨM THỰC ĐÀ LẠT -->
+        <section class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div>
+              <span class="font-label text-label-md text-light-secondary uppercase tracking-wider">Hương vị cao nguyên</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Ẩm thực Đà Lạt</h2>
+            </div>
+            <button type="button" data-nav="kham-pha" data-section="am-thuc" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline cursor-pointer">
+              <span>Khám phá 8 món đặc sản</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant shadow-sm flex flex-col">
+              <div class="aspect-square overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrD-O_AbionndQoVFin51bNm-IwwobwqTSAk6KLMexaN199ph0xjIqhoRoecKX7jtWErSSwsYw5R_Wh9nDqaT9U-0WBpWhwxUtc1CCz4UfWmf-Dag-Ct0rErRt0gMSpEIUwAPMtBLzVfGIN1VjdRUgUF1PI7LX433eGEqO1BwrZV1ar2YxipJ08i5LBU1fHCkufJX152pMlf1UhmxsxzTQseBhW3uD13PwDrWZrbjPmya3HNZV98d0UcU9DS89lq2cA" alt="Bánh tráng nướng" loading="lazy" class="w-full h-full object-cover"></div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs"><h3 class="font-title text-title-md">Bánh tráng nướng</h3><p class="font-body text-body-md text-light-on-surface-variant">Giòn thơm trên bếp than hồng cùng trứng cút, hành lá và khô bò.</p></div>
+            </article>
+            <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant shadow-sm flex flex-col">
+              <div class="aspect-square overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDrcvzT282H4sIFv51XSKr-y4ijSZ6c6Sr84CbxXRv__QSThBBhDREae0KaCyD8oCoeXB0f5cJQGvujI3GMSnjVh4hIoHifss_B_6wTmjYrEYJlTPu4TshBy1wjpidCn19hIuiaTZ-nHygMFRjN5vS0JWl94m3Dq-1qsved9OhEOBlPeHqzpy7hEEjezThBiu3wZ0N8f0mgcu0GuEpzIFReBas0FDZjAvFGqK_YFOPyhL7kiot6c9YTUH1x" alt="Lẩu gà lá é" loading="lazy" class="w-full h-full object-cover"></div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs"><h3 class="font-title text-title-md">Lẩu gà lá é</h3><p class="font-body text-body-md text-light-on-surface-variant">Nước dùng thanh ngọt, vị cay nhẹ của ớt xiêm và hương thơm lá é.</p></div>
+            </article>
+            <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant shadow-sm flex flex-col">
+              <div class="aspect-square overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDvNbQQJBsuUMZDtbRDJT7WT0W2TOqzlM8sRpnbxsNj4cPT4wVGtwIfwMBex7FX48t58XhTq6StTyQjikzwYOhnj4JAhihzQ6eRooA8LsFbWrPv5x6Mo2dL3Ds1Cg1hoVrmRLxToB-tt8c7TYHINsLC5-SNN9DaBf1FAc4wYM9bilIQ4KjwruP_BVjny-5WkJNyY_3Sn3sfbVdXnWFB6wtY7TeVJVL1GuhXLL7x_DrYULUI-4czu7VB" alt="Bánh căn" loading="lazy" class="w-full h-full object-cover"></div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs"><h3 class="font-title text-title-md">Bánh căn</h3><p class="font-body text-body-md text-light-on-surface-variant">Đổ khuôn đất nóng giòn, ăn kèm nước mắm hành và xíu mại ấm bụng.</p></div>
+            </article>
+            <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant shadow-sm flex flex-col">
+              <div class="aspect-square overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrC_6iNsCQc49UrsnfxAm-aEgTfdg3J_Q57lDOsEMsxWy8x1c3a4_3H-68GSsE_DVPgeZLJdzOCmLEQ2-iuG5Byzh_ZhfIRepS1clVYbXrHzHPtiIp5ORV7L249npcpH_ieNveZeX91e6HF8TuSpA-30qJon3S_MJ-bHF4rWCLuoTRaMPFKJwfFOaPpaoakROGY9KmytIUnBB1qgy8YvJWaAbF1mb0q22ugjADtHoo_Kx1S4Ngum" alt="Kem bơ Đà Lạt" loading="lazy" class="w-full h-full object-cover"></div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs"><h3 class="font-title text-title-md">Kem bơ Đà Lạt</h3><p class="font-body text-body-md text-light-on-surface-variant">Bơ sáp xay mịn kết hợp kem dừa mát lạnh và dừa khô giòn tan.</p></div>
+            </article>
+          </div>
+        </section>
+
+        <!-- F. ĐÁNH GIÁ KHÁCH HÀNG (MINH HỌA) -->
+        <section class="bg-light-surface-container-low py-section-lg">
+          <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+            <div>
+              <span class="font-label text-label-md text-light-secondary uppercase tracking-wider">Cảm nhận hành trình (Nội dung đánh giá minh họa)</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Đánh giá khách hàng</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">Lưu ý: Các đánh giá dưới đây là nội dung mẫu minh họa giao diện, không phải đánh giá khách hàng thực tế.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+              <article class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-xs text-warm-gold"><span class="material-symbols-outlined" style="font-variation-settings:&#39;FILL&#39; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings:&#39;FILL&#39; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings:&#39;FILL&#39; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings:&#39;FILL&#39; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings:&#39;FILL&#39; 1;">star</span></div>
+                <p class="font-body text-body-md text-light-on-surface-variant flex-1">“Lịch trình săn mây Cầu Đất rất nhẹ nhàng, hướng dẫn viên am hiểu các góc chụp ảnh đẹp và quán cà phê yên tĩnh.”</p>
+                <div class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                  <span class="w-10 h-10 rounded-full bg-pastel-green text-light-primary flex items-center justify-center font-title text-title-md">MA</span>
+                  <div><p class="font-label text-label-lg">Minh Anh (Khách mẫu)</p><p class="font-label text-label-sm text-light-on-surface-variant">Đánh giá minh họa • TP.HCM</p></div>
+                </div>
+              </article>
+              <article class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-xs text-warm-gold"><span class="material-symbols-outlined" style="font-variation-settings:&#39;FILL&#39; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings:&#39;FILL&#39; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings:&#39;FILL&#39; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings:&#39;FILL&#39; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings:&#39;FILL&#39; 1;">star</span></div>
+                <p class="font-body text-body-md text-light-on-surface-variant flex-1">“Chuyến đi 3 ngày 2 đêm giúp gia đình mình khám phá trọn vẹn từ Langbiang đến các quán ăn địa phương chuẩn vị.”</p>
+                <div class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                  <span class="w-10 h-10 rounded-full bg-sunlit-yellow text-light-tertiary flex items-center justify-center font-title text-title-md">QT</span>
+                  <div><p class="font-label text-label-lg">Quốc Tuấn (Khách mẫu)</p><p class="font-label text-label-sm text-light-on-surface-variant">Đánh giá minh họa • Hà Nội</p></div>
+                </div>
+              </article>
+              <article class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-xs text-warm-gold"><span class="material-symbols-outlined" style="font-variation-settings:&#39;FILL&#39; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings:&#39;FILL&#39; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings:&#39;FILL&#39; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings:&#39;FILL&#39; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings:&#39;FILL&#39; 1;">star</span></div>
+                <p class="font-body text-body-md text-light-on-surface-variant flex-1">“Màu sắc website dịu mắt, thông tin điểm đến rõ ràng và dễ chọn tour phù hợp cho nhóm bạn cuối tuần.”</p>
+                <div class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                  <span class="w-10 h-10 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-title text-title-md">TN</span>
+                  <div><p class="font-label text-label-lg">Thảo Nhi (Khách mẫu)</p><p class="font-label text-label-sm text-light-on-surface-variant">Đánh giá minh họa • Đà Nẵng</p></div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- G. BANNER KHẢO SÁT -->
+        <section class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section-lg">
+          <div class="relative rounded-xl overflow-hidden min-h-[360px] flex items-center">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAr9LiTQ06Gq2A1jhlzZDz0zlqfP-wrBFLg7w3ff2XWZ0QTCZw8BZgZG-1Etss5Pdoiht8WNXjpMvSUHYJtEzrSwjLcMYqBq5VIU2zkvwgMIUEyl3VA9O58oTWroift5vN581JPOyu2QC7PmeAYehA6K7Xj5opcbBNuqThxCOlm5sFcDtW6fk0drg1GbhuxRd-OdTNMCxrtKxZMjV_Lpg4Xk_NCCHL3Q819czAnTINn-J5mSXiyNK_c4lg" alt="Cảnh quan thung lũng thông và hồ nước Đà Lạt" loading="lazy" class="absolute inset-0 w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-r from-light-primary/95 via-light-primary/85 to-light-primary/75"></div>
+            <div class="relative z-10 p-gutter-xl lg:p-section-sm max-w-2xl flex flex-col gap-gutter-md">
+              <span class="inline-flex self-start px-gutter-md py-gutter-xs rounded-full bg-sunlit-yellow text-light-tertiary font-label text-label-md">Khảo sát ý kiến du khách</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-primary text-balance">CÙNG CHÚNG TÔI KHÁM PHÁ NHU CẦU DU LỊCH ĐÀ LẠT</h2>
+              <p class="font-body text-body-lg text-light-surface-container-low text-pretty">Mỗi ý kiến của bạn đều góp phần giúp chúng tôi hiểu hơn về nhu cầu du lịch Đà Lạt và xây dựng những hành trình phù hợp, thú vị hơn. Hãy dành vài phút tham gia khảo sát nhé!</p>
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                <a href="https://forms.gle/xWVYHyoVp5TNH4Kv5" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-sunlit-yellow text-light-tertiary hover:bg-warm-gold transition-colors">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">assignment</span>
+                  <span class="font-label text-label-lg">THAM GIA KHẢO SÁT NGAY</span>
+                </a>
+                <button type="button" data-nav="khao-sat" class="font-label text-label-lg text-light-on-primary underline cursor-pointer">Xem trang khảo sát</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ==================== PAGE 2: KHÁM PHÁ ĐÀ LẠT ==================== -->
+      <div id="page-kham-pha" class="page-panel hidden">
+        <section class="relative min-h-[360px] flex items-center overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDFG19tLZFmUg3IS79L3b790Bc-incdDWi6pbGQGo_YTOfgKQ_pzwfBYo4LbkMxPELhDyxMoaA1NQvBaufu50kxgl2AARRtsS47Y_SVG0U9X0GlgMP_yvf1yos_E2OP8vdeEUMj_4s5kamgSiXlAVVUSIOIVBvn6zrOOAEajXJRvzzuGjU7TuM9zjlo15M94QCuBmreXYp_MCrbk-eyPmBKoq0HNsjWueWBjt5L1IlqBgnE9mcZG6HHGQQTXpuG7CPGff1c" alt="Con đường hoa mai anh đào Đà Lạt" class="absolute inset-0 w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-r from-light-scrim/85 via-light-scrim/60 to-light-scrim/35"></div>
+          <div class="relative z-10 max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section-sm w-full">
+            <div class="max-w-2xl flex flex-col gap-gutter-sm">
+              <span class="inline-flex self-start px-gutter-md py-gutter-xs rounded-full bg-pastel-green text-light-primary font-label text-label-md">Cẩm nang toàn diện</span>
+              <h1 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-primary">KHÁM PHÁ ĐÀ LẠT</h1>
+              <p class="font-body text-body-lg text-light-surface-container-low">Từ tổng quan lịch sử, 10 địa điểm nổi tiếng, văn hóa bản địa đến ẩm thực và dịch vụ lưu trú.</p>
+            </div>
+          </div>
+        </section>
+
+        <div class="bg-light-surface-container-lowest border-b border-light-outline-variant py-gutter-md">
+          <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-wrap gap-gutter-sm">
+            <a href="#tong-quan" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-variant text-light-primary font-label text-label-md">Tổng quan về Đà Lạt</a>
+            <a href="#dia-diem" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-md hover:bg-light-surface-variant">Địa điểm tham quan (10)</a>
+            <a href="#van-hoa" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-md hover:bg-light-surface-variant">Văn hóa &amp; đời sống</a>
+            <a href="#am-thuc" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-md hover:bg-light-surface-variant">Ẩm thực &amp; đặc sản (8)</a>
+            <a href="#cam-nang" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-md hover:bg-light-surface-variant">Cẩm nang du lịch (7)</a>
+            <a href="#dich-vu" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-md hover:bg-light-surface-variant">Dịch vụ du lịch (6)</a>
+          </div>
+        </div>
+
+        <!-- TỔNG QUAN -->
+        <section id="tong-quan" class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-wider">Tổng quan về Đà Lạt</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Thành phố sương mù trên cao nguyên Lâm Viên</h2>
+            <div class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+              <p><strong>Vị trí địa lý:</strong> Thuộc tỉnh Lâm Đồng, nằm ở độ cao khoảng 1.500m so với mực nước biển.</p>
+              <p><strong>Khí hậu:</strong> Ôn hòa quanh năm (15°C – 24°C), hai mùa mưa nắng rõ rệt, sáng sớm thường có sương mù.</p>
+              <p><strong>Lịch sử &amp; đặc trưng:</strong> Hình thành từ năm 1893, nổi bật với biệt thự kiến trúc Pháp cổ, rừng thông và văn hóa hoa đặc sắc.</p>
+              <p><strong>Nét nổi bật du lịch:</strong> Kết hợp hài hòa giữa săn mây, nghỉ dưỡng sinh thái, cà phê phong cảnh và ẩm thực đường phố.</p>
+            </div>
+          </div>
+          <div class="lg:col-span-7 grid grid-cols-2 gap-gutter-md">
+            <figure class="rounded-lg overflow-hidden aspect-[4/3]"><img src="https://lh3.googleusercontent.com/aida/ALJJyrB1DWy0wYWBTn6iqEzjBL6rb5BmyEHkz7JVH1xjYzZocnbi2o4lvHESaTrHQ9uL0XBYVZ5ypZEPjacGxY_-yrN-i7ash4TMypiUDYlu4wUhc7D3L0po8vWbjnSCbkgYZoXpvWyJu3UVfkesrh2R3n54tXIT_BMLia9yRKDE4iPv00O3DcMqmqQBVtKvVjvCdA0P9_xQaYyH-ZMvZSIRjHfQErJaE_eN_cl71pbW2vS8QSA0H77MLhw4bAh_" alt="Rừng thông Đà Lạt" loading="lazy" class="w-full h-full object-cover"></figure>
+            <figure class="rounded-lg overflow-hidden aspect-[4/3]"><img src="https://lh3.googleusercontent.com/aida/ALJJyrBxjjSinqqeEmdBs2M1C6QmCAF3rgnCLvEm26fuzlzaHz00fS7C3i0-dL8BrPZGHYC3yMvOI4J2Q4fdbHt_jtJ23BYrivYrUsOPCO-MRVa7VnrHuwuRhr4JUwLZNgaAaC2KZNGO3apC23sBrwEVSTnzhmbEperJVCDr2Gp5dOlMnndmpgzE8gM-wm4bVv0ADx4-SjmpvXFEkDx4_7py56RNhbWbikQEf9B-aBJeYxosuq4rFyT57rkOow" alt="Hồ Xuân Hương" loading="lazy" class="w-full h-full object-cover"></figure>
+            <figure class="rounded-lg overflow-hidden aspect-[4/3]"><img src="https://lh3.googleusercontent.com/aida/ALJJyrAC06MjuQvGS7kekbd-A5dN4NbtUjeTnrmTBWhYOzgS9fP3bxGj_Q0qqURT8C2thmBJFN-vtZt6uHzMxCjNKn9mqaCmxR1t8B6QWaNapes4sjgkwYQZoeRHKU4aF-dKhbUR82l9hEz2jW2rdq2k5P1STJTyto5tNE7jkvgOPhSho8b7g5zc6M9GX65shTR2p8Y_avRvVDOPvR1ewGPU22kjoR_87RsokwE9bNsuYcyubSMUGmD148k1PGvpwQZouQ" alt="Thành phố Đà Lạt" loading="lazy" class="w-full h-full object-cover"></figure>
+            <figure class="rounded-lg overflow-hidden aspect-[4/3]"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDzcS1PNjNTcMKx5dXeEoSzCiFWdlcaFtbi6W_QkOI74zQfFCrzdErsxv3wK4GuryOYjkkang-2snJx5PJZvZ2wPNn-lnnheLpj7XpA5J12yMIit4obh1VoJkn2SBDQge4ffn1tgHzCKSYWvp_mB3zLkOXFHjfOiNMhMb4SD69u8IHxjhx65RUyFD0E_1e9yc0yRgDhrYWAmXDFD_qZgP5TaHoGbN-LppuDMei658U8SmhnlXav1o22it3eK4t6" alt="Vườn hoa Đà Lạt" loading="lazy" class="w-full h-full object-cover"></figure>
+          </div>
+        </section>
+
+        <!-- 10 ĐỊA ĐIỂM -->
+        <section id="dia-diem" class="bg-light-surface-container-low py-section-lg">
+          <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+            <div><span class="font-label text-label-md text-light-secondary uppercase tracking-wider">10 Điểm đến không thể bỏ lỡ</span><h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg">Địa điểm tham quan</h2></div>
+            <div id="explore-places-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch"></div>
+          </div>
+        </section>
+
+        <!-- VĂN HÓA -->
+        <section id="van-hoa" class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section-lg flex flex-col gap-gutter-xl">
+          <div><span class="font-label text-label-md text-light-secondary uppercase tracking-wider">Nhịp sống bản địa</span><h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg">Văn hóa và đời sống Đà Lạt</h2></div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+            <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant"><div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrA3HGVnDPZYCcnuieiGReFDpFkmqForp1Y5MCvFcUWw2dDo4kiMstEjtJldqik3RmoXrxMZuJ6EQFD-QehoEwmlUn4jSLpvFkGHoUAWVuRro5cX2J6mukHrdvSh5XixYhogsaqzAe37CWMHxMi4y_YAh0l5Y_M1cPgmF86NPvID1CRhF00sdTmXialDRrEphitrKi-5HVc-zZOZJ-3AwxzJ00iSaEOpArzjSTN4457hb-9FOxfsOzBEkw" alt="Con người Đà Lạt" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-lg"><h3 class="font-title text-title-lg">Con người Đà Lạt</h3><p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">Hiền hòa, thanh lịch và mến khách, giữ nếp sống chậm rãi đặc trưng phố núi.</p></div></article>
+            <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant"><div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrBWBwII9VMtQOp2GBWfq1E9NeuuKmQq5TOHlWE2fri5yAcUoLfEVjrh6kE2GKI2P5tEkmjEX5AOkY4s0FnL1nMjqfRfRxBO2ZwKSYfNam3iYDi3z7CEMNUpEHB2_HNkmYJ9cfm31YwT9qVPgMuqeSyoJog_2FeY2uVsymh32Paijrv9b3TCYS4s4yl6uXmglQrlMgWz3U1hsuUmJs214Axq2VnYkIYHGkW09sbPdSpyNuqHX2te19SYxQNWjA" alt="Chợ đêm Đà Lạt" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-lg"><h3 class="font-title text-title-lg">Chợ đêm Đà Lạt</h3><p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">Điểm hẹn sôi động mỗi tối với đồ len thủ công, sữa đậu nành nóng và đồ nướng.</p></div></article>
+            <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant"><div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDzcS1PNjNTcMKx5dXeEoSzCiFWdlcaFtbi6W_QkOI74zQfFCrzdErsxv3wK4GuryOYjkkang-2snJx5PJZvZ2wPNn-lnnheLpj7XpA5J12yMIit4obh1VoJkn2SBDQge4ffn1tgHzCKSYWvp_mB3zLkOXFHjfOiNMhMb4SD69u8IHxjhx65RUyFD0E_1e9yc0yRgDhrYWAmXDFD_qZgP5TaHoGbN-LppuDMei658U8SmhnlXav1o22it3eK4t6" alt="Lễ hội hoa" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-lg"><h3 class="font-title text-title-lg">Lễ hội hoa</h3><p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">Festival Hoa Đà Lạt tôn vinh nghề trồng hoa và nghệ thuật trang trí quanh hồ.</p></div></article>
+            <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant"><div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrAC06MjuQvGS7kekbd-A5dN4NbtUjeTnrmTBWhYOzgS9fP3bxGj_Q0qqURT8C2thmBJFN-vtZt6uHzMxCjNKn9mqaCmxR1t8B6QWaNapes4sjgkwYQZoeRHKU4aF-dKhbUR82l9hEz2jW2rdq2k5P1STJTyto5tNE7jkvgOPhSho8b7g5zc6M9GX65shTR2p8Y_avRvVDOPvR1ewGPU22kjoR_87RsokwE9bNsuYcyubSMUGmD148k1PGvpwQZouQ" alt="Kiến trúc cổ" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-lg"><h3 class="font-title text-title-lg">Kiến trúc cổ</h3><p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">Những ngôi biệt thự mái ngói, nhà ga cổ và công trình mang dấu ấn Đông Dương.</p></div></article>
+            <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant"><div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDRlN30bgFwcrAKibf_LW_wCseUsVmDnKzQr9fLFYSJjAlHeppzfG4lmJZZ3kpgT1B-7Z_uMwKWsIcqV45uq1ReM9rzTN7YUGQR27Akg_GfloNVQuWDdDi7PccWo3bChqZUfI3pPzpB_w72HS5RifeVhnlTRoYogA_bWCRGm7uPyiJr0J_LbwFZ8ebzgpq9bbS_Nf0RMtTKZMkKECEhE_Tbmh3yMyCqwy2FTu8Qjhj4jIKvaHbx-1SIK_c1" alt="Làng nghề" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-lg"><h3 class="font-title text-title-lg">Các làng nghề truyền thống</h3><p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">Làng hoa Vạn Thành, Thái Phiên, làng chè Cầu Đất và nghề làm hồng treo gió.</p></div></article>
+            <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant"><div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrA_I4IXSms59TgFzifF9J9S8epA99fLVEkpXivust0cipugAwlztUav3vYp4wN9sy05136Wk7E_4OEg_sywK5EkY0IdDTs-5RLJQAL6-WLKoHGUjO0YRXXGzSp3-46ky6MGbhqDrUEymrJtWta4y-gUTOtBsxOL_uSxGR6SUJAMZxPbmvHqoqK1IRU4PA2w-5YZKY1FUnWZ0r87lfMf0AT2f_ShMFasARxELxfdV2FyP4Q4yiYsxbNI_r7ew_4" alt="Âm nhạc rừng thông" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-lg"><h3 class="font-title text-title-lg">Âm nhạc &amp; cà phê đồi</h3><p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">Không gian acoustic mộc mạc giữa rừng thông tạo nên nét riêng cho du khách.</p></div></article>
+          </div>
+        </section>
+
+        <!-- 8 MÓN ẨM THỰC -->
+        <section id="am-thuc" class="bg-light-surface-variant/40 py-section-lg">
+          <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+            <div><span class="font-label text-label-md text-light-secondary uppercase tracking-wider">Food Travel Magazine • Giá tham khảo</span><h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg">Ẩm thực và đặc sản Đà Lạt</h2></div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+              <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant flex flex-col"><div class="aspect-square overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrD-O_AbionndQoVFin51bNm-IwwobwqTSAk6KLMexaN199ph0xjIqhoRoecKX7jtWErSSwsYw5R_Wh9nDqaT9U-0WBpWhwxUtc1CCz4UfWmf-Dag-Ct0rErRt0gMSpEIUwAPMtBLzVfGIN1VjdRUgUF1PI7LX433eGEqO1BwrZV1ar2YxipJ08i5LBU1fHCkufJX152pMlf1UhmxsxzTQseBhW3uD13PwDrWZrbjPmya3HNZV98d0UcU9DS89lq2cA" alt="Bánh tráng nướng" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-md flex flex-col flex-1 gap-gutter-xs"><h3 class="font-title text-title-md">Bánh tráng nướng</h3><p class="font-body text-body-md text-light-on-surface-variant flex-1">Vỏ giòn rụm, béo ngậy trứng cút, phô mai và hành phi.</p><p class="font-mono text-mono-md text-light-primary">20.000 – 35.000 VNĐ (Tham khảo)</p></div></article>
+              <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant flex flex-col"><div class="aspect-square overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDrcvzT282H4sIFv51XSKr-y4ijSZ6c6Sr84CbxXRv__QSThBBhDREae0KaCyD8oCoeXB0f5cJQGvujI3GMSnjVh4hIoHifss_B_6wTmjYrEYJlTPu4TshBy1wjpidCn19hIuiaTZ-nHygMFRjN5vS0JWl94m3Dq-1qsved9OhEOBlPeHqzpy7hEEjezThBiu3wZ0N8f0mgcu0GuEpzIFReBas0FDZjAvFGqK_YFOPyhL7kiot6c9YTUH1x" alt="Lẩu gà lá é" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-md flex flex-col flex-1 gap-gutter-xs"><h3 class="font-title text-title-md">Lẩu gà lá é</h3><p class="font-body text-body-md text-light-on-surface-variant flex-1">Nước lẩu thanh ngọt măng tươi, thơm nồng vị lá é.</p><p class="font-mono text-mono-md text-light-primary">250.000 – 350.000 VNĐ (Tham khảo)</p></div></article>
+              <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant flex flex-col"><div class="aspect-square overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDvNbQQJBsuUMZDtbRDJT7WT0W2TOqzlM8sRpnbxsNj4cPT4wVGtwIfwMBex7FX48t58XhTq6StTyQjikzwYOhnj4JAhihzQ6eRooA8LsFbWrPv5x6Mo2dL3Ds1Cg1hoVrmRLxToB-tt8c7TYHINsLC5-SNN9DaBf1FAc4wYM9bilIQ4KjwruP_BVjny-5WkJNyY_3Sn3sfbVdXnWFB6wtY7TeVJVL1GuhXLL7x_DrYULUI-4czu7VB" alt="Bánh căn" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-md flex flex-col flex-1 gap-gutter-xs"><h3 class="font-title text-title-md">Bánh căn</h3><p class="font-body text-body-md text-light-on-surface-variant flex-1">Vỏ bánh gạo giòn ấm chấm xíu mại béo mềm.</p><p class="font-mono text-mono-md text-light-primary">35.000 – 55.000 VNĐ (Tham khảo)</p></div></article>
+              <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant flex flex-col"><div class="aspect-square overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrC_6iNsCQc49UrsnfxAm-aEgTfdg3J_Q57lDOsEMsxWy8x1c3a4_3H-68GSsE_DVPgeZLJdzOCmLEQ2-iuG5Byzh_ZhfIRepS1clVYbXrHzHPtiIp5ORV7L249npcpH_ieNveZeX91e6HF8TuSpA-30qJon3S_MJ-bHF4rWCLuoTRaMPFKJwfFOaPpaoakROGY9KmytIUnBB1qgy8YvJWaAbF1mb0q22ugjADtHoo_Kx1S4Ngum" alt="Kem bơ" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-md flex flex-col flex-1 gap-gutter-xs"><h3 class="font-title text-title-md">Kem bơ</h3><p class="font-body text-body-md text-light-on-surface-variant flex-1">Bơ sáp dẻo mịn hòa cùng kem dừa mát lạnh.</p><p class="font-mono text-mono-md text-light-primary">25.000 – 40.000 VNĐ (Tham khảo)</p></div></article>
+              <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant flex flex-col"><div class="aspect-square overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDyqe9HTpcziY4hIBIH1yPs5c27QSwAOtKI1-WnpOx33vJMKYjbv-85mm2B4KWSGktpqt5EWbtrxD-3EhFW8gzRJnN4taQHaWx0aBbu-cN258gQugU9lK0gqn_9ig8YovxjMOuGtbOIrz185Gsy54h2X8sv89t5gzXe-zB-3FKt_DYwQx9ecKNqt-xC-CZ44y7-gkhZAUR5pPJ9Nau-2xYhUTG0_0a8B4REVfcXjqGJMulPCEPfQM3DAYe5" alt="Sữa đậu nành nóng" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-md flex flex-col flex-1 gap-gutter-xs"><h3 class="font-title text-title-md">Sữa đậu nành nóng</h3><p class="font-body text-body-md text-light-on-surface-variant flex-1">Ly sữa đậu nành thơm béo ấm tay trong tiết trời đêm.</p><p class="font-mono text-mono-md text-light-primary">15.000 – 25.000 VNĐ (Tham khảo)</p></div></article>
+              <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant flex flex-col"><div class="aspect-square overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDznzm_1tzgUv7wg9pW9cSLDz3B5GY-Xs-trXyUU14X8jYhVbDUFO-skwHNYU3lGfH7KxgGzz4eRpGoPJZa66dBHGx5rDaFrsuvnSE6fwXklaDAJ_9OB8MIKn2oahb7hXM_zHur5Wo52X74-2FNU9zMI_OPkhHRBo9adaZTVD-0htGHOgt5MtjvEfI-2fgiZOj2WRybB-s3dKttJfWyv9UODAtFHW0U3nDbOHejKgwcEyXa2-dTJUIwHBf8AaN1Bls" alt="Dâu tây Đà Lạt" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-md flex flex-col flex-1 gap-gutter-xs"><h3 class="font-title text-title-md">Dâu tây Đà Lạt</h3><p class="font-body text-body-md text-light-on-surface-variant flex-1">Trái đỏ mọng, vị chua ngọt tự nhiên tại nông trại.</p><p class="font-mono text-mono-md text-light-primary">150.000 – 350.000 VNĐ/kg (Tham khảo)</p></div></article>
+              <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant flex flex-col"><div class="aspect-square overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrBnVkH8GLM8DknhmvCtgVjJoPiq43UzFwvITLmd4nRfjW6cVGkTqSVvCoqXoDrP9VcjbPrMpIuZSJ0LDDofVbTcO__bvf27aiXuvmjiayWCrEjREYuOWNQwYRGfI2vi2-gD03Gm0vtDWb5KyT3YgexRzH2fy6MuirIb2zuvIRt_ar__9o-ja_XBZD73LNPb6pjPeBBlzjOui5274Jco0xsE5dMx03f3KovS28ko-veu3NxgxJe9rHWZx6IAY4A" alt="Hồng treo gió" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-md flex flex-col flex-1 gap-gutter-xs"><h3 class="font-title text-title-md">Hồng treo gió</h3><p class="font-body text-body-md text-light-on-surface-variant flex-1">Đặc sản sấy gió tự nhiên dẻo mềm, tươm mật ngọt thanh.</p><p class="font-mono text-mono-md text-light-primary">180.000 – 280.000 VNĐ (Tham khảo)</p></div></article>
+              <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant flex flex-col"><div class="aspect-square overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrCwMq82A8ZWh4Iei8NkKD6VWjVArfPFLw5YaKSF0ZRjfNFx0UOlqEtzwVe2L4YZXTWb7qGYPFOpzXuJlSJ5wy3e9OkTrwGJ6xODkOh3mZwxoOCo1CsrXyjVqdcLwD8DjfipoVG8Hinwpp4nbOsjuoQCsCBxGAQ6nz0dJl3ycItabIhvmYGEh3fsPRoB4HMDUneUerxPjytkNiBHTJkS5XnjZy41KJugDTuikcrmkONCa-z1n0uvVzzAwfg" alt="Atiso Đà Lạt" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-md flex flex-col flex-1 gap-gutter-xs"><h3 class="font-title text-title-md">Atiso Đà Lạt</h3><p class="font-body text-body-md text-light-on-surface-variant flex-1">Trà hoa atiso thanh nhiệt hoặc canh hầm bổ dưỡng.</p><p class="font-mono text-mono-md text-light-primary">80.000 – 180.000 VNĐ (Tham khảo)</p></div></article>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7 BÀI CẨM NANG -->
+        <section id="cam-nang" class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section-lg flex flex-col gap-gutter-xl">
+          <div><span class="font-label text-label-md text-light-secondary uppercase tracking-wider">Kinh nghiệm hữu ích</span><h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg">Cẩm nang du lịch Đà Lạt</h2></div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+            <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant"><div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrA_I4IXSms59TgFzifF9J9S8epA99fLVEkpXivust0cipugAwlztUav3vYp4wN9sy05136Wk7E_4OEg_sywK5EkY0IdDTs-5RLJQAL6-WLKoHGUjO0YRXXGzSp3-46ky6MGbhqDrUEymrJtWta4y-gUTOtBsxOL_uSxGR6SUJAMZxPbmvHqoqK1IRU4PA2w-5YZKY1FUnWZ0r87lfMf0AT2f_ShMFasARxELxfdV2FyP4Q4yiYsxbNI_r7ew_4" alt="Hành lý" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-md"><h3 class="font-title text-title-md">Chuẩn bị hành lý</h3><p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">Áo ấm, giày bám tốt, pin dự phòng và kem dưỡng ẩm.</p></div></article>
+            <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant"><div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDFG19tLZFmUg3IS79L3b790Bc-incdDWi6pbGQGo_YTOfgKQ_pzwfBYo4LbkMxPELhDyxMoaA1NQvBaufu50kxgl2AARRtsS47Y_SVG0U9X0GlgMP_yvf1yos_E2OP8vdeEUMj_4s5kamgSiXlAVVUSIOIVBvn6zrOOAEajXJRvzzuGjU7TuM9zjlo15M94QCuBmreXYp_MCrbk-eyPmBKoq0HNsjWueWBjt5L1IlqBgnE9mcZG6HHGQQTXpuG7CPGff1c" alt="Trang phục" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-md"><h3 class="font-title text-title-md">Trang phục phù hợp</h3><p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">Phối nhiều lớp với áo len mỏng, trench coat và gam pastel.</p></div></article>
+            <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant"><div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrAC06MjuQvGS7kekbd-A5dN4NbtUjeTnrmTBWhYOzgS9fP3bxGj_Q0qqURT8C2thmBJFN-vtZt6uHzMxCjNKn9mqaCmxR1t8B6QWaNapes4sjgkwYQZoeRHKU4aF-dKhbUR82l9hEz2jW2rdq2k5P1STJTyto5tNE7jkvgOPhSho8b7g5zc6M9GX65shTR2p8Y_avRvVDOPvR1ewGPU22kjoR_87RsokwE9bNsuYcyubSMUGmD148k1PGvpwQZouQ" alt="Phương tiện" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-md"><h3 class="font-title text-title-md">Phương tiện di chuyển</h3><p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">Limousine, máy bay đến Liên Khương, thuê xe máy hoặc ô tô.</p></div></article>
+            <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant"><div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDwiAoG8UuxrluRHHey6yNIgylGKqdayXqnDrJfTCBWMcEV7xj06UQGrrvthDPhK7ye_5sQmb4snl6fvMU9bnySrkQXFyPuu63Jp9m0HLcz-dnCZ-Putkvc3Hmcyp6VahNtqHucZ2xD5GwQhVPrJzI2REFNs899SeEgl2D1r-jHDpm9fWhkNVenizLnK_Sv85IRzRUjPuf42V7eFX2iB5xoxUorGLQnBH52FGRhFKGkazwxfQ-zDorxr2hfYRIZ" alt="Thời điểm" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-md"><h3 class="font-title text-title-md">Thời điểm du lịch</h3><p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">Tháng 11–3 trời nắng đẹp, săn mây và mùa hoa mai anh đào.</p></div></article>
+            <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant"><div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrBWBwII9VMtQOp2GBWfq1E9NeuuKmQq5TOHlWE2fri5yAcUoLfEVjrh6kE2GKI2P5tEkmjEX5AOkY4s0FnL1nMjqfRfRxBO2ZwKSYfNam3iYDi3z7CEMNUpEHB2_HNkmYJ9cfm31YwT9qVPgMuqeSyoJog_2FeY2uVsymh32Paijrv9b3TCYS4s4yl6uXmglQrlMgWz3U1hsuUmJs214Axq2VnYkIYHGkW09sbPdSpyNuqHX2te19SYxQNWjA" alt="Tiết kiệm" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-md"><h3 class="font-title text-title-md">Tiết kiệm chi phí</h3><p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">Đặt phòng sớm ngày thường, ghép tour săn mây sáng.</p></div></article>
+            <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant"><div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrBxjjSinqqeEmdBs2M1C6QmCAF3rgnCLvEm26fuzlzaHz00fS7C3i0-dL8BrPZGHYC3yMvOI4J2Q4fdbHt_jtJ23BYrivYrUsOPCO-MRVa7VnrHuwuRhr4JUwLZNgaAaC2KZNGO3apC23sBrwEVSTnzhmbEperJVCDr2Gp5dOlMnndmpgzE8gM-wm4bVv0ADx4-SjmpvXFEkDx4_7py56RNhbWbikQEf9B-aBJeYxosuq4rFyT57rkOow" alt="Lịch trình 2N1Đ" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-md"><h3 class="font-title text-title-md">Lịch trình 2 ngày 1 đêm</h3><p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">Hồ Xuân Hương – Ga Đà Lạt – Chợ đêm – Săn mây Cầu Đất.</p></div></article>
+            <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant"><div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrANzRe6jIqLepwKBShk-alIXR5El2I_Ai5EOAPx27X6MPHStPi_3cQvYq54ekcxGxolaoQSZgOAKX9Fp_fTNE6TNeh-HQtWpkmBNt6qAwA7GIc1V839Qeq82qGHrqFnmuzJ5nHGkuRlwUU7nBnt3WhaHF7Z_ewiOAAI2ixXmDn81z52ecc5DVSAvQTLP2uVjWp9FwZbXP8VGhEdzxuL0wc4wq66EjJ91HxRvB7RPknwZY2xM_1qvvMoutdejA" alt="Lịch trình 3N2Đ" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-md"><h3 class="font-title text-title-md">Lịch trình 3 ngày 2 đêm</h3><p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">Langbiang, Thác Datanla, săn mây và cà phê rừng thông.</p></div></article>
+          </div>
+        </section>
+
+        <!-- 6 DỊCH VỤ -->
+        <section id="dich-vu" class="bg-light-surface-container-low py-section-lg">
+          <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+            <div><span class="font-label text-label-md text-light-secondary uppercase tracking-wider">Dịch vụ hỗ trợ • Giá minh họa / tham khảo</span><h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg">Dịch vụ du lịch</h2></div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+              <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant flex flex-col"><div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrD_EmZJXDax66NjlxJQbKeedVqrYDwr3JaEm1aMmVv_N_jQYCy3L9TkW5EPVMLUzWfbYqYCOyV1Bu4V1_iog_uuEKjVhmJAC7-Y1-RUTA-IHRbDEmc5vusG4MelS9DvqaiWOoSS4yDJTjv8Rdj4bUyRD_lpeOxy3dj7lUe4SWROEmvzBsGa-OrV4k-3z59nQL_qb4DPfLH3J2z1FjMy_L7zGcTavMplwARhuE1jDRwKLEDtGV_32k8D6LGC2A" alt="Khách sạn" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-lg flex flex-col flex-1 gap-gutter-sm"><h3 class="font-title text-title-lg">Khách sạn &amp; Homestay</h3><p class="font-body text-body-md text-light-on-surface-variant flex-1">Đa dạng từ homestay view đồi thông đến villa nghỉ dưỡng.</p><p class="font-mono text-mono-md text-light-primary">Từ 550.000 VNĐ/đêm (Tham khảo)</p><button type="button" data-nav="lien-he" class="self-start px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md cursor-pointer">Liên hệ tư vấn</button></div></article>
+              <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant flex flex-col"><div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDFG19tLZFmUg3IS79L3b790Bc-incdDWi6pbGQGo_YTOfgKQ_pzwfBYo4LbkMxPELhDyxMoaA1NQvBaufu50kxgl2AARRtsS47Y_SVG0U9X0GlgMP_yvf1yos_E2OP8vdeEUMj_4s5kamgSiXlAVVUSIOIVBvn6zrOOAEajXJRvzzuGjU7TuM9zjlo15M94QCuBmreXYp_MCrbk-eyPmBKoq0HNsjWueWBjt5L1IlqBgnE9mcZG6HHGQQTXpuG7CPGff1c" alt="Thuê xe" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-lg flex flex-col flex-1 gap-gutter-sm"><h3 class="font-title text-title-lg">Thuê xe máy, ô tô</h3><p class="font-body text-body-md text-light-on-surface-variant flex-1">Xe đời mới giao tận khách sạn kèm bản đồ gợi ý.</p><p class="font-mono text-mono-md text-light-primary">Từ 120.000 VNĐ/ngày (Tham khảo)</p><button type="button" data-nav="lien-he" class="self-start px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md cursor-pointer">Liên hệ tư vấn</button></div></article>
+              <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant flex flex-col"><div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrCwMq82A8ZWh4Iei8NkKD6VWjVArfPFLw5YaKSF0ZRjfNFx0UOlqEtzwVe2L4YZXTWb7qGYPFOpzXuJlSJ5wy3e9OkTrwGJ6xODkOh3mZwxoOCo1CsrXyjVqdcLwD8DjfipoVG8Hinwpp4nbOsjuoQCsCBxGAQ6nz0dJl3ycItabIhvmYGEh3fsPRoB4HMDUneUerxPjytkNiBHTJkS5XnjZy41KJugDTuikcrmkONCa-z1n0uvVzzAwfg" alt="Xe đưa đón" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-lg flex flex-col flex-1 gap-gutter-sm"><h3 class="font-title text-title-lg">Xe đưa đón sân bay</h3><p class="font-body text-body-md text-light-on-surface-variant flex-1">Đưa đón sân bay Liên Khương và tuyến liên tỉnh đúng giờ.</p><p class="font-mono text-mono-md text-light-primary">Từ 250.000 VNĐ/chuyến (Tham khảo)</p><button type="button" data-nav="lien-he" class="self-start px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md cursor-pointer">Liên hệ tư vấn</button></div></article>
+              <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant flex flex-col"><div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrAP2geNLy3wGpUwy05uiDC2wtZ6LgJTS0CbpLEfwnsF4vnlEwx9L3vLcCNkJ0LMjycu7UUjdGGc8VYCmEQr1MxgBniIoPvhtNU40maJEmGQJrE1R8uMAeEvojwN6K2st2xLXLoUFaEfZKOz8DHkumigatw9CZMhr80lfc1vxlk44uQyZbDQQOTdWq7aziXlc7D0yqcozSstIECHvsMYTDKCJA-MRDJhdLisaBCHLJpUbCHzJItNQ4s_bCjUw95eFP8" alt="Hướng dẫn viên" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-lg flex flex-col flex-1 gap-gutter-sm"><h3 class="font-title text-title-lg">Hướng dẫn viên</h3><p class="font-body text-body-md text-light-on-surface-variant flex-1">Hướng dẫn viên am hiểu lịch sử, văn hóa và ẩm thực.</p><p class="font-mono text-mono-md text-light-primary">Từ 500.000 VNĐ/ngày (Tham khảo)</p><button type="button" data-nav="lien-he" class="self-start px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md cursor-pointer">Liên hệ tư vấn</button></div></article>
+              <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant flex flex-col"><div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrAXy3EbwIgP_ZpQjcRS1Ymj7hJAeV7khxGN8b3i8sY9Yq1RmpnQkUH8wh-suoxeY1No09hRbtHTGtV55KNQGIdzaEaRUYS42P15oa5iVuDl5U0x7uFz7phMyz4we84PU8WWRBCIY9jRr79bxVtFqmR73IfzTWXqPMX2e37K0G8eCQCs4Fjzfr5IFPNmrzPL02mslulyt3RKRgNT3EKWgU3nzivqTRj1-abebFUPCwlYGODhnfQyASlKsg" alt="Chụp ảnh" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-lg flex flex-col flex-1 gap-gutter-sm"><h3 class="font-title text-title-lg">Dịch vụ chụp ảnh</h3><p class="font-body text-body-md text-light-on-surface-variant flex-1">Lưu giữ khoảnh khắc gia đình, cặp đôi tại rừng thông.</p><p class="font-mono text-mono-md text-light-primary">Từ 800.000 VNĐ/gói (Tham khảo)</p><button type="button" data-nav="lien-he" class="self-start px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md cursor-pointer">Liên hệ tư vấn</button></div></article>
+              <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant flex flex-col"><div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDrcvzT282H4sIFv51XSKr-y4ijSZ6c6Sr84CbxXRv__QSThBBhDREae0KaCyD8oCoeXB0f5cJQGvujI3GMSnjVh4hIoHifss_B_6wTmjYrEYJlTPu4TshBy1wjpidCn19hIuiaTZ-nHygMFRjN5vS0JWl94m3Dq-1qsved9OhEOBlPeHqzpy7hEEjezThBiu3wZ0N8f0mgcu0GuEpzIFReBas0FDZjAvFGqK_YFOPyhL7kiot6c9YTUH1x" alt="Ăn uống" loading="lazy" class="w-full h-full object-cover"></div><div class="p-gutter-lg flex flex-col flex-1 gap-gutter-sm"><h3 class="font-title text-title-lg">Dịch vụ ăn uống</h3><p class="font-body text-body-md text-light-on-surface-variant flex-1">Đặt bàn nhà hàng đặc sản, tiệc nướng BBQ ngoài trời.</p><p class="font-mono text-mono-md text-light-primary">Từ 180.000 VNĐ/suất (Tham khảo)</p><button type="button" data-nav="lien-he" class="self-start px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md cursor-pointer">Liên hệ tư vấn</button></div></article>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ==================== PAGE 3: TOUR DU LỊCH ==================== -->
+      <div id="page-tour-du-lich" class="page-panel hidden">
+        <section class="relative min-h-[360px] flex items-center overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB1DWy0wYWBTn6iqEzjBL6rb5BmyEHkz7JVH1xjYzZocnbi2o4lvHESaTrHQ9uL0XBYVZ5ypZEPjacGxY_-yrN-i7ash4TMypiUDYlu4wUhc7D3L0po8vWbjnSCbkgYZoXpvWyJu3UVfkesrh2R3n54tXIT_BMLia9yRKDE4iPv00O3DcMqmqQBVtKvVjvCdA0P9_xQaYyH-ZMvZSIRjHfQErJaE_eN_cl71pbW2vS8QSA0H77MLhw4bAh_" alt="Biển mây và đồi thông Đà Lạt" class="absolute inset-0 w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-r from-light-scrim/85 via-light-scrim/60 to-light-scrim/35"></div>
+          <div class="relative z-10 max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section-sm w-full">
+            <div class="max-w-2xl flex flex-col gap-gutter-sm">
+              <span class="inline-flex self-start px-gutter-md py-gutter-xs rounded-full bg-sunlit-yellow text-light-tertiary font-label text-label-md">Lịch trình mẫu • Giá minh họa</span>
+              <h1 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-primary">CHỌN HÀNH TRÌNH – LƯU GIỮ KHOẢNH KHẮC</h1>
+              <p class="font-body text-body-lg text-light-surface-container-low">Tìm kiếm và lọc tour theo thời gian, mức giá minh họa hoặc loại hình trải nghiệm yêu thích.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-gutter-xl">
+          <div class="bg-light-surface-container-lowest rounded-xl p-gutter-lg border border-light-outline-variant shadow-sm grid grid-cols-1 md:grid-cols-4 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md">Tìm kiếm tour</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined text-title-md text-light-outline absolute left-gutter-md pointer-events-none" aria-hidden="true">search</span>
+                <input id="search-input" type="search" placeholder="Ví dụ: săn mây, 2 ngày..." class="w-full pl-10 pr-gutter-md py-gutter-sm rounded-md bg-light-surface border border-light-outline-variant text-body-md">
+              </div>
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md">Thời gian</span>
+              <select id="filter-duration" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface border border-light-outline-variant text-body-md">
+                <option value="all">Tất cả thời gian</option>
+                <option value="1d">Trong ngày / 1 ngày</option>
+                <option value="2d">2 ngày 1 đêm</option>
+                <option value="3d">3 ngày 2 đêm</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md">Mức giá minh họa</span>
+              <select id="filter-price" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface border border-light-outline-variant text-body-md">
+                <option value="all">Tất cả mức giá</option>
+                <option value="under500">Dưới 500.000 VNĐ</option>
+                <option value="500to1500">500.000 – 1.500.000 VNĐ</option>
+                <option value="over1500">Trên 1.500.000 VNĐ</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md">Loại hình</span>
+              <select id="filter-type" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface border border-light-outline-variant text-body-md">
+                <option value="all">Tất cả loại hình</option>
+                <option value="san-may">Săn mây &amp; Thiên nhiên</option>
+                <option value="kham-pha">Khám phá thành phố</option>
+                <option value="nghi-duong">Nghỉ dưỡng &amp; Ẩm thực</option>
+              </select>
+            </label>
+          </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin pb-section-lg">
+          <div id="tours-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl"></div>
+        </section>
+      </div>
+
+      <!-- ==================== PAGE 4: ĐẶT TOUR ==================== -->
+      <div id="page-dat-tour" class="page-panel hidden">
+        <section class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section-sm flex flex-col gap-gutter-xl">
+          <div>
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-wider">Gửi yêu cầu hành trình (Giao diện Demo)</span>
+            <h1 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">ĐẶT TOUR DU LỊCH ĐÀ LẠT</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant">Chi phí hiển thị là chi phí dự kiến minh họa. Yêu cầu chỉ được ghi nhận trên giao diện demo.</p>
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <form id="booking-form" class="lg:col-span-7 bg-light-surface-container-lowest rounded-xl p-gutter-lg lg:p-gutter-xl border border-light-outline-variant shadow-sm flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs"><span class="font-label text-label-md">Họ và tên *</span><input type="text" required placeholder="Nguyễn Minh Anh" class="px-gutter-md py-gutter-sm rounded-md bg-light-surface border border-light-outline-variant text-body-md"></label>
+                <label class="flex flex-col gap-gutter-xs"><span class="font-label text-label-md">Số điện thoại *</span><input type="tel" required placeholder="0900 123 456" class="px-gutter-md py-gutter-sm rounded-md bg-light-surface border border-light-outline-variant text-body-md"></label>
+              </div>
+              <label class="flex flex-col gap-gutter-xs"><span class="font-label text-label-md">Email *</span><input type="email" required placeholder="ban@example.com" class="px-gutter-md py-gutter-sm rounded-md bg-light-surface border border-light-outline-variant text-body-md"></label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md">Tour muốn đăng ký *</span>
+                <select id="bk-tour" class="px-gutter-md py-gutter-sm rounded-md bg-light-surface border border-light-outline-variant text-body-md">
+                  <option value="1" data-price="499000" data-name="Tour 1: Đà Lạt 1 ngày">Tour 1: Đà Lạt 1 ngày (499.000 VNĐ/người - Minh họa)</option>
+                  <option value="2" data-price="1290000" data-name="Tour 2: Đà Lạt 2 ngày 1 đêm">Tour 2: Đà Lạt 2 ngày 1 đêm (1.290.000 VNĐ/người - Minh họa)</option>
+                  <option value="3" data-price="1990000" data-name="Tour 3: Đà Lạt 3 ngày 2 đêm">Tour 3: Đà Lạt 3 ngày 2 đêm (1.990.000 VNĐ/người - Minh họa)</option>
+                  <option value="4" data-price="350000" data-name="Tour 4: Tour săn mây Đà Lạt">Tour 4: Tour săn mây Đà Lạt (350.000 VNĐ/người - Minh họa)</option>
+                </select>
+              </label>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs"><span class="font-label text-label-md">Ngày khởi hành dự kiến *</span><input type="date" required class="px-gutter-md py-gutter-sm rounded-md bg-light-surface border border-light-outline-variant text-body-md"></label>
+                <label class="flex flex-col gap-gutter-xs"><span class="font-label text-label-md">Số lượng khách *</span><input id="bk-guests" type="number" min="1" max="30" value="2" required class="px-gutter-md py-gutter-sm rounded-md bg-light-surface border border-light-outline-variant text-body-md"></label>
+              </div>
+              <label class="flex flex-col gap-gutter-xs"><span class="font-label text-label-md">Yêu cầu bổ sung</span><textarea rows="3" placeholder="Ví dụ: Đón tại khách sạn trung tâm, ăn chay..." class="px-gutter-md py-gutter-sm rounded-md bg-light-surface border border-light-outline-variant text-body-md"></textarea></label>
+              <button type="submit" class="px-gutter-xl py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container cursor-pointer">Gửi yêu cầu đặt tour</button>
+              <div id="bk-alert" class="hidden p-gutter-md rounded-lg bg-light-surface-variant text-light-on-surface border border-light-primary/30 font-body text-body-md">
+                <strong>Đã ghi nhận yêu cầu trên giao diện demo!</strong> Hệ thống hiện chưa kết nối máy chủ xử lý trực tuyến nên đây chưa phải xác nhận đặt chỗ thực tế.
+              </div>
+            </form>
+
+            <aside class="lg:col-span-5 flex flex-col gap-gutter-lg">
+              <div class="bg-light-surface-container-lowest rounded-xl p-gutter-lg border border-light-outline-variant shadow-sm flex flex-col gap-gutter-md">
+                <h2 class="font-headline text-headline-md">Tóm tắt &amp; Chi phí dự kiến</h2>
+                <div class="flex flex-col gap-gutter-sm font-body text-body-md border-t border-b border-light-outline-variant py-gutter-md">
+                  <div class="flex justify-between gap-gutter-sm"><span class="text-light-on-surface-variant">Hành trình:</span><strong id="sum-tour" class="text-right">Tour 1: Đà Lạt 1 ngày</strong></div>
+                  <div class="flex justify-between gap-gutter-sm"><span class="text-light-on-surface-variant">Đơn giá minh họa:</span><span id="sum-unit" class="font-mono tabular-nums">499.000 VNĐ</span></div>
+                  <div class="flex justify-between gap-gutter-sm"><span class="text-light-on-surface-variant">Số lượng khách:</span><span id="sum-guests" class="font-mono tabular-nums">2 khách</span></div>
+                </div>
+                <div class="flex justify-between items-baseline"><span class="font-title text-title-md">Tổng dự kiến (Minh họa):</span><span id="sum-total" class="font-headline text-headline-md text-light-primary tabular-nums">998.000 VNĐ</span></div>
+              </div>
+              <div class="grid grid-cols-2 gap-gutter-sm">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD_EmZJXDax66NjlxJQbKeedVqrYDwr3JaEm1aMmVv_N_jQYCy3L9TkW5EPVMLUzWfbYqYCOyV1Bu4V1_iog_uuEKjVhmJAC7-Y1-RUTA-IHRbDEmc5vusG4MelS9DvqaiWOoSS4yDJTjv8Rdj4bUyRD_lpeOxy3dj7lUe4SWROEmvzBsGa-OrV4k-3z59nQL_qb4DPfLH3J2z1FjMy_L7zGcTavMplwARhuE1jDRwKLEDtGV_32k8D6LGC2A" alt="Nghỉ dưỡng villa" loading="lazy" class="rounded-lg aspect-[4/3] object-cover">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA3HGVnDPZYCcnuieiGReFDpFkmqForp1Y5MCvFcUWw2dDo4kiMstEjtJldqik3RmoXrxMZuJ6EQFD-QehoEwmlUn4jSLpvFkGHoUAWVuRro5cX2J6mukHrdvSh5XixYhogsaqzAe37CWMHxMi4y_YAh0l5Y_M1cPgmF86NPvID1CRhF00sdTmXialDRrEphitrKi-5HVc-zZOZJ-3AwxzJ00iSaEOpArzjSTN4457hb-9FOxfsOzBEkw" alt="Cà phê đồi thông" loading="lazy" class="rounded-lg aspect-[4/3] object-cover">
+              </div>
+            </aside>
+          </div>
+        </section>
+      </div>
+
+      <!-- ==================== PAGE 5: KHẢO SÁT DU LỊCH ==================== -->
+      <div id="page-khao-sat" class="page-panel hidden">
+        <section class="relative min-h-[380px] flex items-center overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAr9LiTQ06Gq2A1jhlzZDz0zlqfP-wrBFLg7w3ff2XWZ0QTCZw8BZgZG-1Etss5Pdoiht8WNXjpMvSUHYJtEzrSwjLcMYqBq5VIU2zkvwgMIUEyl3VA9O58oTWroift5vN581JPOyu2QC7PmeAYehA6K7Xj5opcbBNuqThxCOlm5sFcDtW6fk0drg1GbhuxRd-OdTNMCxrtKxZMjV_Lpg4Xk_NCCHL3Q819czAnTINn-J5mSXiyNK_c4lg" alt="Rừng thông và hồ nước Đà Lạt" class="absolute inset-0 w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-r from-light-primary/95 via-light-primary/85 to-light-primary/70"></div>
+          <div class="relative z-10 max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section-sm w-full">
+            <div class="max-w-3xl flex flex-col gap-gutter-md">
+              <span class="inline-flex self-start px-gutter-md py-gutter-xs rounded-full bg-sunlit-yellow text-light-tertiary font-label text-label-md">KHẢO SÁT NHU CẦU VÀ TRẢI NGHIỆM DU LỊCH ĐÀ LẠT</span>
+              <h1 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-primary text-balance">CÙNG CHÚNG TÔI KHÁM PHÁ NHU CẦU DU LỊCH ĐÀ LẠT</h1>
+              <p class="font-body text-body-lg text-light-surface-container-low text-pretty">Mỗi ý kiến của bạn đều góp phần giúp chúng tôi hiểu hơn về nhu cầu du lịch Đà Lạt và xây dựng những hành trình phù hợp, thú vị hơn. Hãy dành vài phút tham gia khảo sát nhé!</p>
+              <div class="pt-gutter-xs">
+                <a href="https://forms.gle/xWVYHyoVp5TNH4Kv5" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-sunlit-yellow text-light-tertiary hover:bg-warm-gold shadow-md">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">assignment</span>
+                  <span class="font-label text-label-lg">THAM GIA KHẢO SÁT NGAY</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="max-w-5xl mx-auto px-gutter-md lg:px-page-margin py-section-lg flex flex-col gap-gutter-xl">
+          <div class="bg-light-surface-container-lowest rounded-xl p-gutter-xl border border-light-outline-variant shadow-sm grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center">
+            <div class="md:col-span-7 flex flex-col gap-gutter-md">
+              <h2 class="font-headline text-headline-md">Biểu mẫu Google Forms chính thức</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">Nhấn nút bên dưới để mở biểu mẫu khảo sát chính thức trong tab mới.</p>
+              <a href="https://forms.gle/xWVYHyoVp5TNH4Kv5" target="_blank" rel="noopener noreferrer" class="self-start inline-flex items-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg">
+                <span>THAM GIA KHẢO SÁT NGAY</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+              </a>
+              <p class="font-mono text-mono-md text-light-on-surface-variant break-all">https://forms.gle/xWVYHyoVp5TNH4Kv5</p>
+            </div>
+            <div class="md:col-span-5 grid grid-cols-2 gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDRlN30bgFwcrAKibf_LW_wCseUsVmDnKzQr9fLFYSJjAlHeppzfG4lmJZZ3kpgT1B-7Z_uMwKWsIcqV45uq1ReM9rzTN7YUGQR27Akg_GfloNVQuWDdDi7PccWo3bChqZUfI3pPzpB_w72HS5RifeVhnlTRoYogA_bWCRGm7uPyiJr0J_LbwFZ8ebzgpq9bbS_Nf0RMtTKZMkKECEhE_Tbmh3yMyCqwy2FTu8Qjhj4jIKvaHbx-1SIK_c1" alt="Đồi chè" loading="lazy" class="rounded-lg aspect-[4/3] object-cover">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDwiAoG8UuxrluRHHey6yNIgylGKqdayXqnDrJfTCBWMcEV7xj06UQGrrvthDPhK7ye_5sQmb4snl6fvMU9bnySrkQXFyPuu63Jp9m0HLcz-dnCZ-Putkvc3Hmcyp6VahNtqHucZ2xD5GwQhVPrJzI2REFNs899SeEgl2D1r-jHDpm9fWhkNVenizLnK_Sv85IRzRUjPuf42V7eFX2iB5xoxUorGLQnBH52FGRhFKGkazwxfQ-zDorxr2hfYRIZ" alt="Săn mây" loading="lazy" class="rounded-lg aspect-[4/3] object-cover">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxjjSinqqeEmdBs2M1C6QmCAF3rgnCLvEm26fuzlzaHz00fS7C3i0-dL8BrPZGHYC3yMvOI4J2Q4fdbHt_jtJ23BYrivYrUsOPCO-MRVa7VnrHuwuRhr4JUwLZNgaAaC2KZNGO3apC23sBrwEVSTnzhmbEperJVCDr2Gp5dOlMnndmpgzE8gM-wm4bVv0ADx4-SjmpvXFEkDx4_7py56RNhbWbikQEf9B-aBJeYxosuq4rFyT57rkOow" alt="Hồ Xuân Hương" loading="lazy" class="rounded-lg aspect-[4/3] object-cover">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA3HGVnDPZYCcnuieiGReFDpFkmqForp1Y5MCvFcUWw2dDo4kiMstEjtJldqik3RmoXrxMZuJ6EQFD-QehoEwmlUn4jSLpvFkGHoUAWVuRro5cX2J6mukHrdvSh5XixYhogsaqzAe37CWMHxMi4y_YAh0l5Y_M1cPgmF86NPvID1CRhF00sdTmXialDRrEphitrKi-5HVc-zZOZJ-3AwxzJ00iSaEOpArzjSTN4457hb-9FOxfsOzBEkw" alt="Cà phê" loading="lazy" class="rounded-lg aspect-[4/3] object-cover">
+            </div>
+          </div>
+          <div class="bg-light-surface-variant/60 rounded-xl p-gutter-lg border border-light-outline-variant flex flex-col sm:flex-row items-center gap-gutter-lg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDzcS1PNjNTcMKx5dXeEoSzCiFWdlcaFtbi6W_QkOI74zQfFCrzdErsxv3wK4GuryOYjkkang-2snJx5PJZvZ2wPNn-lnnheLpj7XpA5J12yMIit4obh1VoJkn2SBDQge4ffn1tgHzCKSYWvp_mB3zLkOXFHjfOiNMhMb4SD69u8IHxjhx65RUyFD0E_1e9yc0yRgDhrYWAmXDFD_qZgP5TaHoGbN-LppuDMei658U8SmhnlXav1o22it3eK4t6" alt="Vườn hoa Đà Lạt" loading="lazy" class="w-28 h-28 rounded-xl object-cover shrink-0">
+            <div>
+              <h3 class="font-headline text-title-lg text-light-primary">Lời cảm ơn từ CHILL ĐÀ LẠT</h3>
+              <p class="font-body text-body-lg">“Cảm ơn bạn đã dành thời gian chia sẻ ý kiến. Sự đóng góp của bạn là nguồn thông tin quý giá cho dự án du lịch Đà Lạt của chúng tôi.”</p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ==================== PAGE 6: LIÊN HỆ ==================== -->
+      <div id="page-lien-he" class="page-panel hidden">
+        <section class="relative min-h-[320px] flex items-center overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxjjSinqqeEmdBs2M1C6QmCAF3rgnCLvEm26fuzlzaHz00fS7C3i0-dL8BrPZGHYC3yMvOI4J2Q4fdbHt_jtJ23BYrivYrUsOPCO-MRVa7VnrHuwuRhr4JUwLZNgaAaC2KZNGO3apC23sBrwEVSTnzhmbEperJVCDr2Gp5dOlMnndmpgzE8gM-wm4bVv0ADx4-SjmpvXFEkDx4_7py56RNhbWbikQEf9B-aBJeYxosuq4rFyT57rkOow" alt="Hồ Xuân Hương Đà Lạt" class="absolute inset-0 w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-r from-light-scrim/85 via-light-scrim/70 to-light-scrim/50"></div>
+          <div class="relative z-10 max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section-sm w-full">
+            <h1 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-primary">LIÊN HỆ CHILL ĐÀ LẠT</h1>
+            <p class="font-body text-body-lg text-light-surface-container-low mt-gutter-xs">Đội ngũ tư vấn luôn sẵn sàng hỗ trợ lịch trình và giải đáp thông tin du lịch Đà Lạt.</p>
+          </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="bg-light-surface-container-lowest rounded-xl p-gutter-lg border border-light-outline-variant shadow-sm flex flex-col gap-gutter-md">
+              <h2 class="font-headline text-headline-md">Thông tin liên hệ (Mẫu)</h2>
+              <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-light-primary" aria-hidden="true">location_on</span> Khu vực Hồ Xuân Hương, TP. Đà Lạt, Lâm Đồng</li>
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-light-primary" aria-hidden="true">call</span> 0900 123 456 (Số điện thoại mẫu)</li>
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-light-primary" aria-hidden="true">mail</span> lienhe@chilldalat.demo</li>
+              </ul>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <span class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-variant text-light-primary font-label text-label-md">Facebook: /chilldalat.demo</span>
+                <span class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-variant text-light-primary font-label text-label-md">Zalo: 0900 123 456</span>
+              </div>
+            </div>
+            <figure class="rounded-xl overflow-hidden border border-light-outline-variant shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAP2geNLy3wGpUwy05uiDC2wtZ6LgJTS0CbpLEfwnsF4vnlEwx9L3vLcCNkJ0LMjycu7UUjdGGc8VYCmEQr1MxgBniIoPvhtNU40maJEmGQJrE1R8uMAeEvojwN6K2st2xLXLoUFaEfZKOz8DHkumigatw9CZMhr80lfc1vxlk44uQyZbDQQOTdWq7aziXlc7D0yqcozSstIECHvsMYTDKCJA-MRDJhdLisaBCHLJpUbCHzJItNQ4s_bCjUw95eFP8" alt="Đội ngũ tư vấn" loading="lazy" class="w-full aspect-[4/3] object-cover">
+              <figcaption class="p-gutter-md bg-light-surface-container-lowest font-body text-body-md text-light-on-surface-variant">Đội ngũ tư vấn lịch trình và dịch vụ địa phương (Ảnh minh họa).</figcaption>
+            </figure>
+          </div>
+
+          <form id="contact-form" class="lg:col-span-7 bg-light-surface-container-lowest rounded-xl p-gutter-lg lg:p-gutter-xl border border-light-outline-variant shadow-sm flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-md">Gửi tin nhắn tư vấn</h2>
+            <label class="flex flex-col gap-gutter-xs"><span class="font-label text-label-md">Họ và tên *</span><input type="text" required placeholder="Nguyễn Thảo Nhi" class="px-gutter-md py-gutter-sm rounded-md bg-light-surface border border-light-outline-variant text-body-md"></label>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs"><span class="font-label text-label-md">Email *</span><input type="email" required placeholder="ban@example.com" class="px-gutter-md py-gutter-sm rounded-md bg-light-surface border border-light-outline-variant text-body-md"></label>
+              <label class="flex flex-col gap-gutter-xs"><span class="font-label text-label-md">Số điện thoại *</span><input type="tel" required placeholder="0900 123 456" class="px-gutter-md py-gutter-sm rounded-md bg-light-surface border border-light-outline-variant text-body-md"></label>
+            </div>
+            <label class="flex flex-col gap-gutter-xs"><span class="font-label text-label-md">Nội dung tin nhắn *</span><textarea rows="5" required placeholder="Tôi muốn hỏi thêm về lịch trình săn mây..." class="px-gutter-md py-gutter-sm rounded-md bg-light-surface border border-light-outline-variant text-body-md"></textarea></label>
+            <button type="submit" class="self-start px-gutter-xl py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container cursor-pointer">Gửi tin nhắn</button>
+            <div id="ct-alert" class="hidden p-gutter-md rounded-lg bg-light-surface-variant text-light-on-surface border border-light-primary/30 font-body text-body-md">
+              <strong>Đã ghi nhận nội dung trên giao diện demo!</strong> Hiện website chưa kết nối hệ thống gửi tin nhắn trực tuyến.
+            </div>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="relative bg-light-inverse-surface text-light-inverse-on-surface overflow-hidden">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrDFG19tLZFmUg3IS79L3b790Bc-incdDWi6pbGQGo_YTOfgKQ_pzwfBYo4LbkMxPELhDyxMoaA1NQvBaufu50kxgl2AARRtsS47Y_SVG0U9X0GlgMP_yvf1yos_E2OP8vdeEUMj_4s5kamgSiXlAVVUSIOIVBvn6zrOOAEajXJRvzzuGjU7TuM9zjlo15M94QCuBmreXYp_MCrbk-eyPmBKoq0HNsjWueWBjt5L1IlqBgnE9mcZG6HHGQQTXpuG7CPGff1c" alt aria-hidden="true" loading="lazy" class="absolute inset-0 w-full h-full object-cover opacity-15">
+      <div class="relative z-10 max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section-sm grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-headline text-title-lg text-light-inverse-on-surface">CHILL ĐÀ LẠT</span>
+          <p class="font-body text-body-md text-light-inverse-on-surface/80">Nền tảng giới thiệu vẻ đẹp thiên nhiên, văn hóa, ẩm thực và gợi ý hành trình du lịch Đà Lạt.</p>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md">Menu nhanh</h3>
+          <nav class="flex flex-col items-start gap-gutter-xs font-body text-body-md text-light-inverse-on-surface/80">
+            <button type="button" data-nav="trang-chu" class="hover:text-pastel-green cursor-pointer">Trang chủ</button>
+            <button type="button" data-nav="kham-pha" class="hover:text-pastel-green cursor-pointer">Khám phá Đà Lạt</button>
+            <button type="button" data-nav="tour-du-lich" class="hover:text-pastel-green cursor-pointer">Tour du lịch</button>
+            <button type="button" data-nav="dat-tour" class="hover:text-pastel-green cursor-pointer">Đặt tour</button>
+            <button type="button" data-nav="khao-sat" class="hover:text-pastel-green cursor-pointer">Khảo sát du lịch</button>
+            <button type="button" data-nav="lien-he" class="hover:text-pastel-green cursor-pointer">Liên hệ</button>
+          </nav>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md">Thông tin liên hệ (Mẫu)</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-light-inverse-on-surface/80">
+            <li>Phường Xuân Hương, TP. Đà Lạt</li>
+            <li>0900 123 456 (Số mẫu)</li>
+            <li>lienhe@chilldalat.demo</li>
+          </ul>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md">Kết nối &amp; Khảo sát</h3>
+          <a href="https://forms.gle/xWVYHyoVp5TNH4Kv5" target="_blank" rel="noopener noreferrer" class="font-label text-label-md text-sunlit-yellow hover:underline">Tham gia khảo sát Google Forms →</a>
+        </div>
+      </div>
+      <div class="relative z-10 border-t border-light-outline/30 py-gutter-md text-center font-body text-body-md text-light-inverse-on-surface/70">
+        © 2026 CHILL ĐÀ LẠT. Giao diện minh họa dự án website du lịch Đà Lạt.
+      </div>
+    </footer>
+  </div>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox" class="hidden fixed inset-0 z-50 bg-light-scrim/85 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to">
+    <div class="relative max-w-4xl w-full bg-light-surface-container-lowest rounded-xl overflow-hidden shadow-2xl">
+      <button id="lightbox-close" type="button" aria-label="Đóng ảnh" class="absolute top-gutter-md right-gutter-md z-10 w-10 h-10 rounded-full bg-light-surface-container-lowest text-light-on-surface flex items-center justify-center shadow-md"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
+      <img id="lightbox-img" src alt class="w-full max-h-[768px] object-contain bg-light-inverse-surface" data-stitch-vh="max-h-[768px]===max-h-[75vh]">
+      <div class="p-gutter-md"><p id="lightbox-caption" class="font-title text-title-md text-light-on-surface"></p></div>
+    </div>
+  </div>
+
+  <!-- PLACE DETAIL MODAL -->
+  <div id="place-modal" class="hidden fixed inset-0 z-50 bg-light-scrim/75 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="pm-title">
+    <div class="bg-light-surface-container-lowest rounded-xl max-w-3xl w-full max-h-[921px] overflow-y-auto shadow-2xl" data-stitch-vh="max-h-[921px]===max-h-[90vh]">
+      <div class="sticky top-0 bg-light-surface-container-lowest border-b border-light-outline-variant p-gutter-lg flex items-center justify-between">
+        <h3 id="pm-title" class="font-headline text-headline-md"></h3>
+        <button id="pm-close" type="button" aria-label="Đóng" class="w-9 h-9 rounded-full border border-light-outline-variant flex items-center justify-center"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
+      </div>
+      <div class="p-gutter-lg flex flex-col gap-gutter-md">
+        <div id="pm-gallery" class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm"></div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm bg-light-surface-container-low p-gutter-md rounded-lg font-body text-body-md">
+          <p><strong>Địa chỉ:</strong> <span id="pm-address"></span></p>
+          <p><strong>Thời gian gợi ý:</strong> <span id="pm-time"></span></p>
+        </div>
+        <p id="pm-desc" class="font-body text-body-lg text-light-on-surface-variant"></p>
+        <p class="font-body text-body-md"><strong>Hoạt động trải nghiệm:</strong> <span id="pm-activities"></span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOUR DETAIL MODAL -->
+  <div id="tour-modal" class="hidden fixed inset-0 z-50 bg-light-scrim/75 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="tm-title">
+    <div class="bg-light-surface-container-lowest rounded-xl max-w-4xl w-full max-h-[921px] overflow-y-auto shadow-2xl" data-stitch-vh="max-h-[921px]===max-h-[90vh]">
+      <div class="sticky top-0 z-10 bg-light-surface-container-lowest border-b border-light-outline-variant p-gutter-lg flex items-center justify-between">
+        <div><h2 id="tm-title" class="font-headline text-headline-md"></h2><p id="tm-price" class="font-mono text-mono-md text-light-primary"></p></div>
+        <button id="tm-close" type="button" aria-label="Đóng" class="w-10 h-10 rounded-full border border-light-outline-variant flex items-center justify-center"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
+      </div>
+      <div class="p-gutter-lg flex flex-col gap-gutter-lg">
+        <div id="tm-gallery" class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-sm"></div>
+        <p id="tm-intro" class="font-body text-body-lg text-light-on-surface-variant"></p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md bg-light-surface-container-low p-gutter-md rounded-lg font-body text-body-md">
+          <div><strong>Địa điểm tham quan:</strong> <span id="tm-places"></span></div>
+          <div><strong>Thực đơn ăn uống:</strong> <span id="tm-menu"></span></div>
+          <div><strong>Nơi nghỉ:</strong> <span id="tm-hotel"></span></div>
+          <div><strong>Phương tiện:</strong> <span id="tm-transport"></span></div>
+        </div>
+        <div><h3 class="font-title text-title-lg mb-gutter-sm">Lịch trình chi tiết</h3><ul id="tm-itinerary" class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface-variant list-disc pl-gutter-lg"></ul></div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <div class="bg-light-surface-variant/50 p-gutter-md rounded-lg"><h4 class="font-title text-title-md text-light-primary mb-gutter-xs">Dịch vụ bao gồm</h4><p id="tm-included" class="font-body text-body-md"></p></div>
+          <div class="bg-light-surface-container p-gutter-md rounded-lg"><h4 class="font-title text-title-md mb-gutter-xs">Không bao gồm &amp; Chính sách</h4><p id="tm-excluded" class="font-body text-body-md"></p></div>
+        </div>
+        <div class="flex justify-end pt-gutter-sm border-t border-light-outline-variant">
+          <button id="tm-book-btn" type="button" class="px-gutter-xl py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container cursor-pointer">ĐẶT TOUR NGAY</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="a966efb6df309901===../../images/xuan_huong_lake.jpg|||71fd6fc23977d9a1===../../images/lam_vien_square.jpg|||a92fc317e31a113e===../../images/dalat_flower_garden.jpg|||71fd6fc23977d9a1===../../images/lam_vien_square.jpg|||a966efb6df309901===../../images/xuan_huong_lake.jpg|||1c30d5167777cdaf===../../images/dalat_night_market.jpg|||356a63dffb97cb1d===../../images/valley_of_love.jpg|||a92fc317e31a113e===../../images/dalat_flower_garden.jpg|||a23ab17c490bcae9===../../images/dalat_cherry_blossom_road.jpg|||4d5ed5a9aa3b70d5===../../images/cau_dat_tea_hill.jpg|||b74ea01e3e587869===../../images/hero_dalat_clouds.jpg|||9ff8f5a209746a89===../../images/dalat_pine_cafe.jpg|||22f2ed2bc558b85c===../../images/thien_phuc_duc_hill.jpg|||5b97ab991b20a344===../../images/dalat_camping_pine.jpg|||b74ea01e3e587869===../../images/hero_dalat_clouds.jpg|||b345b696fac279b9===../../images/dalat_railway_station.jpg|||a23ab17c490bcae9===../../images/dalat_cherry_blossom_road.jpg|||71fd6fc23977d9a1===../../images/lam_vien_square.jpg|||b6d139a815d97825===../../images/datanla_waterfall.jpg|||67523dadace5560f===../../images/langbiang_mountain.jpg|||5b97ab991b20a344===../../images/dalat_camping_pine.jpg|||67523dadace5560f===../../images/langbiang_mountain.jpg|||b74ea01e3e587869===../../images/hero_dalat_clouds.jpg|||22f2ed2bc558b85c===../../images/thien_phuc_duc_hill.jpg|||a92fc317e31a113e===../../images/dalat_flower_garden.jpg|||356a63dffb97cb1d===../../images/valley_of_love.jpg|||a23ab17c490bcae9===../../images/dalat_cherry_blossom_road.jpg|||4e04f5006ea106da===../../images/dalat_strawberry_farm.jpg|||4d5ed5a9aa3b70d5===../../images/cau_dat_tea_hill.jpg|||bb6e12f016d0e0b3===../../images/food_hong_treo_gio.jpg|||a92fc317e31a113e===../../images/dalat_flower_garden.jpg|||a92fc317e31a113e===../../images/dalat_flower_garden.jpg|||b345b696fac279b9===../../images/dalat_railway_station.jpg|||b6d139a815d97825===../../images/datanla_waterfall.jpg|||71fd6fc23977d9a1===../../images/lam_vien_square.jpg|||104f340ea321b38b===../../images/dalat_resort_villa.jpg|||104f340ea321b38b===../../images/dalat_resort_villa.jpg|||4d5ed5a9aa3b70d5===../../images/cau_dat_tea_hill.jpg|||552bacde17e66c6d===../../images/food_lau_ga_la_e.jpg|||1c30d5167777cdaf===../../images/dalat_night_market.jpg|||5b97ab991b20a344===../../images/dalat_camping_pine.jpg|||5b97ab991b20a344===../../images/dalat_camping_pine.jpg|||67523dadace5560f===../../images/langbiang_mountain.jpg|||356a63dffb97cb1d===../../images/valley_of_love.jpg|||fda17b1ebfca12c7===../../images/food_banh_can.jpg|||22f2ed2bc558b85c===../../images/thien_phuc_duc_hill.jpg|||22f2ed2bc558b85c===../../images/thien_phuc_duc_hill.jpg|||b74ea01e3e587869===../../images/hero_dalat_clouds.jpg|||9ff8f5a209746a89===../../images/dalat_pine_cafe.jpg|||4d5ed5a9aa3b70d5===../../images/cau_dat_tea_hill.jpg">
+    const places = [
+      { name: "Hồ Xuân Hương", address: "Phường 1, TP. Đà Lạt", time: "06:00 – 09:00", desc: "Trái tim xanh giữa lòng thành phố với mặt hồ phẳng lặng soi bóng thông.", activities: "Đi bộ quanh hồ, đạp vịt, ngắm hoàng hôn và uống cà phê ven hồ.", imgs: ["https://lh3.googleusercontent.com/aida/ALJJyrBxjjSinqqeEmdBs2M1C6QmCAF3rgnCLvEm26fuzlzaHz00fS7C3i0-dL8BrPZGHYC3yMvOI4J2Q4fdbHt_jtJ23BYrivYrUsOPCO-MRVa7VnrHuwuRhr4JUwLZNgaAaC2KZNGO3apC23sBrwEVSTnzhmbEperJVCDr2Gp5dOlMnndmpgzE8gM-wm4bVv0ADx4-SjmpvXFEkDx4_7py56RNhbWbikQEf9B-aBJeYxosuq4rFyT57rkOow", "https://lh3.googleusercontent.com/aida/ALJJyrCwMq82A8ZWh4Iei8NkKD6VWjVArfPFLw5YaKSF0ZRjfNFx0UOlqEtzwVe2L4YZXTWb7qGYPFOpzXuJlSJ5wy3e9OkTrwGJ6xODkOh3mZwxoOCo1CsrXyjVqdcLwD8DjfipoVG8Hinwpp4nbOsjuoQCsCBxGAQ6nz0dJl3ycItabIhvmYGEh3fsPRoB4HMDUneUerxPjytkNiBHTJkS5XnjZy41KJugDTuikcrmkONCa-z1n0uvVzzAwfg", "https://lh3.googleusercontent.com/aida/ALJJyrDzcS1PNjNTcMKx5dXeEoSzCiFWdlcaFtbi6W_QkOI74zQfFCrzdErsxv3wK4GuryOYjkkang-2snJx5PJZvZ2wPNn-lnnheLpj7XpA5J12yMIit4obh1VoJkn2SBDQge4ffn1tgHzCKSYWvp_mB3zLkOXFHjfOiNMhMb4SD69u8IHxjhx65RUyFD0E_1e9yc0yRgDhrYWAmXDFD_qZgP5TaHoGbN-LppuDMei658U8SmhnlXav1o22it3eK4t6"] },
+      { name: "Quảng trường Lâm Viên", address: "Đường Trần Quốc Toản", time: "08:00 – 21:00", desc: "Công trình kiến trúc kính hình nụ atiso và hoa dã quỳ đặc trưng.", activities: "Chụp ảnh kiến trúc, dạo mát, thưởng thức đồ ăn vặt buổi tối.", imgs: ["https://lh3.googleusercontent.com/aida/ALJJyrCwMq82A8ZWh4Iei8NkKD6VWjVArfPFLw5YaKSF0ZRjfNFx0UOlqEtzwVe2L4YZXTWb7qGYPFOpzXuJlSJ5wy3e9OkTrwGJ6xODkOh3mZwxoOCo1CsrXyjVqdcLwD8DjfipoVG8Hinwpp4nbOsjuoQCsCBxGAQ6nz0dJl3ycItabIhvmYGEh3fsPRoB4HMDUneUerxPjytkNiBHTJkS5XnjZy41KJugDTuikcrmkONCa-z1n0uvVzzAwfg", "https://lh3.googleusercontent.com/aida/ALJJyrBxjjSinqqeEmdBs2M1C6QmCAF3rgnCLvEm26fuzlzaHz00fS7C3i0-dL8BrPZGHYC3yMvOI4J2Q4fdbHt_jtJ23BYrivYrUsOPCO-MRVa7VnrHuwuRhr4JUwLZNgaAaC2KZNGO3apC23sBrwEVSTnzhmbEperJVCDr2Gp5dOlMnndmpgzE8gM-wm4bVv0ADx4-SjmpvXFEkDx4_7py56RNhbWbikQEf9B-aBJeYxosuq4rFyT57rkOow", "https://lh3.googleusercontent.com/aida/ALJJyrBWBwII9VMtQOp2GBWfq1E9NeuuKmQq5TOHlWE2fri5yAcUoLfEVjrh6kE2GKI2P5tEkmjEX5AOkY4s0FnL1nMjqfRfRxBO2ZwKSYfNam3iYDi3z7CEMNUpEHB2_HNkmYJ9cfm31YwT9qVPgMuqeSyoJog_2FeY2uVsymh32Paijrv9b3TCYS4s4yl6uXmglQrlMgWz3U1hsuUmJs214Axq2VnYkIYHGkW09sbPdSpyNuqHX2te19SYxQNWjA"] },
+      { name: "Thung lũng Tình Yêu", address: "Số 7 Mai Anh Đào", time: "07:30 – 17:00", desc: "Khu sinh thái thơ mộng bên hồ Đa Thiện và đồi thông xanh.", activities: "Dạo vườn hoa, đi cầu kính, chèo thuyền trên hồ.", imgs: ["https://lh3.googleusercontent.com/aida/ALJJyrAXy3EbwIgP_ZpQjcRS1Ymj7hJAeV7khxGN8b3i8sY9Yq1RmpnQkUH8wh-suoxeY1No09hRbtHTGtV55KNQGIdzaEaRUYS42P15oa5iVuDl5U0x7uFz7phMyz4we84PU8WWRBCIY9jRr79bxVtFqmR73IfzTWXqPMX2e37K0G8eCQCs4Fjzfr5IFPNmrzPL02mslulyt3RKRgNT3EKWgU3nzivqTRj1-abebFUPCwlYGODhnfQyASlKsg", "https://lh3.googleusercontent.com/aida/ALJJyrDzcS1PNjNTcMKx5dXeEoSzCiFWdlcaFtbi6W_QkOI74zQfFCrzdErsxv3wK4GuryOYjkkang-2snJx5PJZvZ2wPNn-lnnheLpj7XpA5J12yMIit4obh1VoJkn2SBDQge4ffn1tgHzCKSYWvp_mB3zLkOXFHjfOiNMhMb4SD69u8IHxjhx65RUyFD0E_1e9yc0yRgDhrYWAmXDFD_qZgP5TaHoGbN-LppuDMei658U8SmhnlXav1o22it3eK4t6", "https://lh3.googleusercontent.com/aida/ALJJyrDFG19tLZFmUg3IS79L3b790Bc-incdDWi6pbGQGo_YTOfgKQ_pzwfBYo4LbkMxPELhDyxMoaA1NQvBaufu50kxgl2AARRtsS47Y_SVG0U9X0GlgMP_yvf1yos_E2OP8vdeEUMj_4s5kamgSiXlAVVUSIOIVBvn6zrOOAEajXJRvzzuGjU7TuM9zjlo15M94QCuBmreXYp_MCrbk-eyPmBKoq0HNsjWueWBjt5L1IlqBgnE9mcZG6HHGQQTXpuG7CPGff1c"] },
+      { name: "Đồi chè Cầu Đất", address: "Thôn Trường Thọ, Xuân Trường", time: "05:00 – 09:00", desc: "Triền chè xanh bất tận kết hợp tuabin điện gió và biển mây sáng sớm.", activities: "Săn mây bình minh, chụp ảnh đồi chè, thưởng thức trà nóng.", imgs: ["https://lh3.googleusercontent.com/aida/ALJJyrDRlN30bgFwcrAKibf_LW_wCseUsVmDnKzQr9fLFYSJjAlHeppzfG4lmJZZ3kpgT1B-7Z_uMwKWsIcqV45uq1ReM9rzTN7YUGQR27Akg_GfloNVQuWDdDi7PccWo3bChqZUfI3pPzpB_w72HS5RifeVhnlTRoYogA_bWCRGm7uPyiJr0J_LbwFZ8ebzgpq9bbS_Nf0RMtTKZMkKECEhE_Tbmh3yMyCqwy2FTu8Qjhj4jIKvaHbx-1SIK_c1", "https://lh3.googleusercontent.com/aida/ALJJyrB1DWy0wYWBTn6iqEzjBL6rb5BmyEHkz7JVH1xjYzZocnbi2o4lvHESaTrHQ9uL0XBYVZ5ypZEPjacGxY_-yrN-i7ash4TMypiUDYlu4wUhc7D3L0po8vWbjnSCbkgYZoXpvWyJu3UVfkesrh2R3n54tXIT_BMLia9yRKDE4iPv00O3DcMqmqQBVtKvVjvCdA0P9_xQaYyH-ZMvZSIRjHfQErJaE_eN_cl71pbW2vS8QSA0H77MLhw4bAh_", "https://lh3.googleusercontent.com/aida/ALJJyrA3HGVnDPZYCcnuieiGReFDpFkmqForp1Y5MCvFcUWw2dDo4kiMstEjtJldqik3RmoXrxMZuJ6EQFD-QehoEwmlUn4jSLpvFkGHoUAWVuRro5cX2J6mukHrdvSh5XixYhogsaqzAe37CWMHxMi4y_YAh0l5Y_M1cPgmF86NPvID1CRhF00sdTmXialDRrEphitrKi-5HVc-zZOZJ-3AwxzJ00iSaEOpArzjSTN4457hb-9FOxfsOzBEkw"] },
+      { name: "Đồi Thiên Phúc Đức", address: "Phường 7, TP. Đà Lạt", time: "05:00 – 07:30", desc: "Ngọn đồi hoang sơ với cây thông cô đơn nhìn thẳng sang đỉnh Langbiang.", activities: "Săn mây, cắm trại qua đêm, đón bình minh.", imgs: ["https://lh3.googleusercontent.com/aida/ALJJyrDwiAoG8UuxrluRHHey6yNIgylGKqdayXqnDrJfTCBWMcEV7xj06UQGrrvthDPhK7ye_5sQmb4snl6fvMU9bnySrkQXFyPuu63Jp9m0HLcz-dnCZ-Putkvc3Hmcyp6VahNtqHucZ2xD5GwQhVPrJzI2REFNs899SeEgl2D1r-jHDpm9fWhkNVenizLnK_Sv85IRzRUjPuf42V7eFX2iB5xoxUorGLQnBH52FGRhFKGkazwxfQ-zDorxr2hfYRIZ", "https://lh3.googleusercontent.com/aida/ALJJyrA_I4IXSms59TgFzifF9J9S8epA99fLVEkpXivust0cipugAwlztUav3vYp4wN9sy05136Wk7E_4OEg_sywK5EkY0IdDTs-5RLJQAL6-WLKoHGUjO0YRXXGzSp3-46ky6MGbhqDrUEymrJtWta4y-gUTOtBsxOL_uSxGR6SUJAMZxPbmvHqoqK1IRU4PA2w-5YZKY1FUnWZ0r87lfMf0AT2f_ShMFasARxELxfdV2FyP4Q4yiYsxbNI_r7ew_4", "https://lh3.googleusercontent.com/aida/ALJJyrB1DWy0wYWBTn6iqEzjBL6rb5BmyEHkz7JVH1xjYzZocnbi2o4lvHESaTrHQ9uL0XBYVZ5ypZEPjacGxY_-yrN-i7ash4TMypiUDYlu4wUhc7D3L0po8vWbjnSCbkgYZoXpvWyJu3UVfkesrh2R3n54tXIT_BMLia9yRKDE4iPv00O3DcMqmqQBVtKvVjvCdA0P9_xQaYyH-ZMvZSIRjHfQErJaE_eN_cl71pbW2vS8QSA0H77MLhw4bAh_"] },
+      { name: "Ga Đà Lạt", address: "Số 1 Quang Trung, Phường 10", time: "07:30 – 17:00", desc: "Nhà ga cổ kính với ba mái chóp tam giác lấy cảm hứng từ núi Langbiang.", activities: "Chụp ảnh đầu tàu hơi nước cổ, đi tàu lửa đến Trại Mát.", imgs: ["https://lh3.googleusercontent.com/aida/ALJJyrAC06MjuQvGS7kekbd-A5dN4NbtUjeTnrmTBWhYOzgS9fP3bxGj_Q0qqURT8C2thmBJFN-vtZt6uHzMxCjNKn9mqaCmxR1t8B6QWaNapes4sjgkwYQZoeRHKU4aF-dKhbUR82l9hEz2jW2rdq2k5P1STJTyto5tNE7jkvgOPhSho8b7g5zc6M9GX65shTR2p8Y_avRvVDOPvR1ewGPU22kjoR_87RsokwE9bNsuYcyubSMUGmD148k1PGvpwQZouQ", "https://lh3.googleusercontent.com/aida/ALJJyrDFG19tLZFmUg3IS79L3b790Bc-incdDWi6pbGQGo_YTOfgKQ_pzwfBYo4LbkMxPELhDyxMoaA1NQvBaufu50kxgl2AARRtsS47Y_SVG0U9X0GlgMP_yvf1yos_E2OP8vdeEUMj_4s5kamgSiXlAVVUSIOIVBvn6zrOOAEajXJRvzzuGjU7TuM9zjlo15M94QCuBmreXYp_MCrbk-eyPmBKoq0HNsjWueWBjt5L1IlqBgnE9mcZG6HHGQQTXpuG7CPGff1c", "https://lh3.googleusercontent.com/aida/ALJJyrCwMq82A8ZWh4Iei8NkKD6VWjVArfPFLw5YaKSF0ZRjfNFx0UOlqEtzwVe2L4YZXTWb7qGYPFOpzXuJlSJ5wy3e9OkTrwGJ6xODkOh3mZwxoOCo1CsrXyjVqdcLwD8DjfipoVG8Hinwpp4nbOsjuoQCsCBxGAQ6nz0dJl3ycItabIhvmYGEh3fsPRoB4HMDUneUerxPjytkNiBHTJkS5XnjZy41KJugDTuikcrmkONCa-z1n0uvVzzAwfg"] },
+      { name: "Thác Datanla", address: "QL20 Đèo Prenn, Phường 3", time: "07:30 – 16:30", desc: "Dòng thác 7 tầng chảy qua ghềnh đá giữa rừng thông nguyên sinh.", activities: "Trải nghiệm máng trượt xuyên rừng, ngắm thác và trekking nhẹ.", imgs: ["https://lh3.googleusercontent.com/aida/ALJJyrCCQe4aioBkAqTQ-JEA-JR8mPbbsblBJuCqdSaVgWuwa385eReFx4j0XwXBSzEZuMhQzCUuMOskveNqA8ALeSetFUmxTHzmqNanzhfOU4Z2c-zd7KRfanKY1T_rJHqw0S_JiY6VKuzvEOlm594nzuVQYHYs-RN_ewFeqPJHL1ugsGDvDftOcCchyZXkARpo6OQBb1wWCtgctXLPzBTo3UmkvJbx4zY-aR15-86VU_mdBpQ7Or3yCud0qRUu", "https://lh3.googleusercontent.com/aida/ALJJyrANzRe6jIqLepwKBShk-alIXR5El2I_Ai5EOAPx27X6MPHStPi_3cQvYq54ekcxGxolaoQSZgOAKX9Fp_fTNE6TNeh-HQtWpkmBNt6qAwA7GIc1V839Qeq82qGHrqFnmuzJ5nHGkuRlwUU7nBnt3WhaHF7Z_ewiOAAI2ixXmDn81z52ecc5DVSAvQTLP2uVjWp9FwZbXP8VGhEdzxuL0wc4wq66EjJ91HxRvB7RPknwZY2xM_1qvvMoutdejA", "https://lh3.googleusercontent.com/aida/ALJJyrA_I4IXSms59TgFzifF9J9S8epA99fLVEkpXivust0cipugAwlztUav3vYp4wN9sy05136Wk7E_4OEg_sywK5EkY0IdDTs-5RLJQAL6-WLKoHGUjO0YRXXGzSp3-46ky6MGbhqDrUEymrJtWta4y-gUTOtBsxOL_uSxGR6SUJAMZxPbmvHqoqK1IRU4PA2w-5YZKY1FUnWZ0r87lfMf0AT2f_ShMFasARxELxfdV2FyP4Q4yiYsxbNI_r7ew_4"] },
+      { name: "Núi Langbiang", address: "Thị trấn Lạc Dương", time: "07:00 – 17:00", desc: "Nóc nhà cao nguyên Lâm Viên với tầm nhìn toàn cảnh thung lũng Vàng.", activities: "Đi xe jeep lên đỉnh Radar, trekking, tìm hiểu văn hóa K'Ho.", imgs: ["https://lh3.googleusercontent.com/aida/ALJJyrANzRe6jIqLepwKBShk-alIXR5El2I_Ai5EOAPx27X6MPHStPi_3cQvYq54ekcxGxolaoQSZgOAKX9Fp_fTNE6TNeh-HQtWpkmBNt6qAwA7GIc1V839Qeq82qGHrqFnmuzJ5nHGkuRlwUU7nBnt3WhaHF7Z_ewiOAAI2ixXmDn81z52ecc5DVSAvQTLP2uVjWp9FwZbXP8VGhEdzxuL0wc4wq66EjJ91HxRvB7RPknwZY2xM_1qvvMoutdejA", "https://lh3.googleusercontent.com/aida/ALJJyrB1DWy0wYWBTn6iqEzjBL6rb5BmyEHkz7JVH1xjYzZocnbi2o4lvHESaTrHQ9uL0XBYVZ5ypZEPjacGxY_-yrN-i7ash4TMypiUDYlu4wUhc7D3L0po8vWbjnSCbkgYZoXpvWyJu3UVfkesrh2R3n54tXIT_BMLia9yRKDE4iPv00O3DcMqmqQBVtKvVjvCdA0P9_xQaYyH-ZMvZSIRjHfQErJaE_eN_cl71pbW2vS8QSA0H77MLhw4bAh_", "https://lh3.googleusercontent.com/aida/ALJJyrDwiAoG8UuxrluRHHey6yNIgylGKqdayXqnDrJfTCBWMcEV7xj06UQGrrvthDPhK7ye_5sQmb4snl6fvMU9bnySrkQXFyPuu63Jp9m0HLcz-dnCZ-Putkvc3Hmcyp6VahNtqHucZ2xD5GwQhVPrJzI2REFNs899SeEgl2D1r-jHDpm9fWhkNVenizLnK_Sv85IRzRUjPuf42V7eFX2iB5xoxUorGLQnBH52FGRhFKGkazwxfQ-zDorxr2hfYRIZ"] },
+      { name: "Vườn hoa thành phố", address: "Số 2 Trần Nhân Tông", time: "07:30 – 17:30", desc: "Nơi quy tụ hàng trăm loài hoa đặc trưng của Đà Lạt khoe sắc quanh năm.", activities: "Ngắm hoa cẩm tú cầu, lavender, lan hồ điệp và chụp ảnh.", imgs: ["https://lh3.googleusercontent.com/aida/ALJJyrDzcS1PNjNTcMKx5dXeEoSzCiFWdlcaFtbi6W_QkOI74zQfFCrzdErsxv3wK4GuryOYjkkang-2snJx5PJZvZ2wPNn-lnnheLpj7XpA5J12yMIit4obh1VoJkn2SBDQge4ffn1tgHzCKSYWvp_mB3zLkOXFHjfOiNMhMb4SD69u8IHxjhx65RUyFD0E_1e9yc0yRgDhrYWAmXDFD_qZgP5TaHoGbN-LppuDMei658U8SmhnlXav1o22it3eK4t6", "https://lh3.googleusercontent.com/aida/ALJJyrAXy3EbwIgP_ZpQjcRS1Ymj7hJAeV7khxGN8b3i8sY9Yq1RmpnQkUH8wh-suoxeY1No09hRbtHTGtV55KNQGIdzaEaRUYS42P15oa5iVuDl5U0x7uFz7phMyz4we84PU8WWRBCIY9jRr79bxVtFqmR73IfzTWXqPMX2e37K0G8eCQCs4Fjzfr5IFPNmrzPL02mslulyt3RKRgNT3EKWgU3nzivqTRj1-abebFUPCwlYGODhnfQyASlKsg", "https://lh3.googleusercontent.com/aida/ALJJyrDFG19tLZFmUg3IS79L3b790Bc-incdDWi6pbGQGo_YTOfgKQ_pzwfBYo4LbkMxPELhDyxMoaA1NQvBaufu50kxgl2AARRtsS47Y_SVG0U9X0GlgMP_yvf1yos_E2OP8vdeEUMj_4s5kamgSiXlAVVUSIOIVBvn6zrOOAEajXJRvzzuGjU7TuM9zjlo15M94QCuBmreXYp_MCrbk-eyPmBKoq0HNsjWueWBjt5L1IlqBgnE9mcZG6HHGQQTXpuG7CPGff1c"] },
+      { name: "Các vườn dâu Đà Lạt", address: "Khu Thánh Mẫu / Xuân Thọ", time: "08:00 – 16:30", desc: "Mô hình trồng dâu thủy canh công nghệ cao sạch và ngọt.", activities: "Tự tay hái dâu chín tại giàn và thưởng thức mứt dâu.", imgs: ["https://lh3.googleusercontent.com/aida/ALJJyrDznzm_1tzgUv7wg9pW9cSLDz3B5GY-Xs-trXyUU14X8jYhVbDUFO-skwHNYU3lGfH7KxgGzz4eRpGoPJZa66dBHGx5rDaFrsuvnSE6fwXklaDAJ_9OB8MIKn2oahb7hXM_zHur5Wo52X74-2FNU9zMI_OPkhHRBo9adaZTVD-0htGHOgt5MtjvEfI-2fgiZOj2WRybB-s3dKttJfWyv9UODAtFHW0U3nDbOHejKgwcEyXa2-dTJUIwHBf8AaN1Bls", "https://lh3.googleusercontent.com/aida/ALJJyrDRlN30bgFwcrAKibf_LW_wCseUsVmDnKzQr9fLFYSJjAlHeppzfG4lmJZZ3kpgT1B-7Z_uMwKWsIcqV45uq1ReM9rzTN7YUGQR27Akg_GfloNVQuWDdDi7PccWo3bChqZUfI3pPzpB_w72HS5RifeVhnlTRoYogA_bWCRGm7uPyiJr0J_LbwFZ8ebzgpq9bbS_Nf0RMtTKZMkKECEhE_Tbmh3yMyCqwy2FTu8Qjhj4jIKvaHbx-1SIK_c1", "https://lh3.googleusercontent.com/aida/ALJJyrBnVkH8GLM8DknhmvCtgVjJoPiq43UzFwvITLmd4nRfjW6cVGkTqSVvCoqXoDrP9VcjbPrMpIuZSJ0LDDofVbTcO__bvf27aiXuvmjiayWCrEjREYuOWNQwYRGfI2vi2-gD03Gm0vtDWb5KyT3YgexRzH2fy6MuirIb2zuvIRt_ar__9o-ja_XBZD73LNPb6pjPeBBlzjOui5274Jco0xsE5dMx03f3KovS28ko-veu3NxgxJe9rHWZx6IAY4A"] }
+    ];
+
+    const tours = [
+      { id: 1, title: "Tour 1: Đà Lạt 1 ngày", duration: "1d", durationLabel: "1 ngày", price: 499000, priceText: "499.000 VNĐ/người (Minh họa)", type: "kham-pha", cover: "https://lh3.googleusercontent.com/aida/ALJJyrDzcS1PNjNTcMKx5dXeEoSzCiFWdlcaFtbi6W_QkOI74zQfFCrzdErsxv3wK4GuryOYjkkang-2snJx5PJZvZ2wPNn-lnnheLpj7XpA5J12yMIit4obh1VoJkn2SBDQge4ffn1tgHzCKSYWvp_mB3zLkOXFHjfOiNMhMb4SD69u8IHxjhx65RUyFD0E_1e9yc0yRgDhrYWAmXDFD_qZgP5TaHoGbN-LppuDMei658U8SmhnlXav1o22it3eK4t6", gallery: ["https://lh3.googleusercontent.com/aida/ALJJyrDzcS1PNjNTcMKx5dXeEoSzCiFWdlcaFtbi6W_QkOI74zQfFCrzdErsxv3wK4GuryOYjkkang-2snJx5PJZvZ2wPNn-lnnheLpj7XpA5J12yMIit4obh1VoJkn2SBDQge4ffn1tgHzCKSYWvp_mB3zLkOXFHjfOiNMhMb4SD69u8IHxjhx65RUyFD0E_1e9yc0yRgDhrYWAmXDFD_qZgP5TaHoGbN-LppuDMei658U8SmhnlXav1o22it3eK4t6", "https://lh3.googleusercontent.com/aida/ALJJyrAC06MjuQvGS7kekbd-A5dN4NbtUjeTnrmTBWhYOzgS9fP3bxGj_Q0qqURT8C2thmBJFN-vtZt6uHzMxCjNKn9mqaCmxR1t8B6QWaNapes4sjgkwYQZoeRHKU4aF-dKhbUR82l9hEz2jW2rdq2k5P1STJTyto5tNE7jkvgOPhSho8b7g5zc6M9GX65shTR2p8Y_avRvVDOPvR1ewGPU22kjoR_87RsokwE9bNsuYcyubSMUGmD148k1PGvpwQZouQ", "https://lh3.googleusercontent.com/aida/ALJJyrCCQe4aioBkAqTQ-JEA-JR8mPbbsblBJuCqdSaVgWuwa385eReFx4j0XwXBSzEZuMhQzCUuMOskveNqA8ALeSetFUmxTHzmqNanzhfOU4Z2c-zd7KRfanKY1T_rJHqw0S_JiY6VKuzvEOlm594nzuVQYHYs-RN_ewFeqPJHL1ugsGDvDftOcCchyZXkARpo6OQBb1wWCtgctXLPzBTo3UmkvJbx4zY-aR15-86VU_mdBpQ7Or3yCud0qRUu", "https://lh3.googleusercontent.com/aida/ALJJyrCwMq82A8ZWh4Iei8NkKD6VWjVArfPFLw5YaKSF0ZRjfNFx0UOlqEtzwVe2L4YZXTWb7qGYPFOpzXuJlSJ5wy3e9OkTrwGJ6xODkOh3mZwxoOCo1CsrXyjVqdcLwD8DjfipoVG8Hinwpp4nbOsjuoQCsCBxGAQ6nz0dJl3ycItabIhvmYGEh3fsPRoB4HMDUneUerxPjytkNiBHTJkS5XnjZy41KJugDTuikcrmkONCa-z1n0uvVzzAwfg"], intro: "Hành trình gọn nhẹ trong ngày đưa bạn qua những biểu tượng nổi bật nhất của thành phố ngàn hoa.", places: "Ga Đà Lạt, Vườn hoa thành phố, Thác Datanla, Quảng trường Lâm Viên.", menu: "Cơm niêu Đà Lạt trưa và trà atiso chiều.", hotel: "Không áp dụng (Tour trong ngày).", transport: "Xe du lịch 16 chỗ đời mới.", itinerary: ["08:00 – Đón khách, tham quan Ga Đà Lạt.", "10:00 – Dạo bước Vườn hoa thành phố.", "12:00 – Ăn trưa cơm niêu địa phương.", "14:00 – Khám phá Thác Datanla.", "16:30 – Check-in Quảng trường Lâm Viên."], included: "Xe đưa đón, vé cổng, bữa trưa, nước suối, hướng dẫn viên.", excluded: "Chi phí máng trượt tự túc. Hủy trước 24h miễn phí (mẫu)." },
+      { id: 2, title: "Tour 2: Đà Lạt 2 ngày 1 đêm", duration: "2d", durationLabel: "2 ngày 1 đêm", price: 1290000, priceText: "1.290.000 VNĐ/người (Minh họa)", type: "nghi-duong", cover: "https://lh3.googleusercontent.com/aida/ALJJyrD_EmZJXDax66NjlxJQbKeedVqrYDwr3JaEm1aMmVv_N_jQYCy3L9TkW5EPVMLUzWfbYqYCOyV1Bu4V1_iog_uuEKjVhmJAC7-Y1-RUTA-IHRbDEmc5vusG4MelS9DvqaiWOoSS4yDJTjv8Rdj4bUyRD_lpeOxy3dj7lUe4SWROEmvzBsGa-OrV4k-3z59nQL_qb4DPfLH3J2z1FjMy_L7zGcTavMplwARhuE1jDRwKLEDtGV_32k8D6LGC2A", gallery: ["https://lh3.googleusercontent.com/aida/ALJJyrD_EmZJXDax66NjlxJQbKeedVqrYDwr3JaEm1aMmVv_N_jQYCy3L9TkW5EPVMLUzWfbYqYCOyV1Bu4V1_iog_uuEKjVhmJAC7-Y1-RUTA-IHRbDEmc5vusG4MelS9DvqaiWOoSS4yDJTjv8Rdj4bUyRD_lpeOxy3dj7lUe4SWROEmvzBsGa-OrV4k-3z59nQL_qb4DPfLH3J2z1FjMy_L7zGcTavMplwARhuE1jDRwKLEDtGV_32k8D6LGC2A", "https://lh3.googleusercontent.com/aida/ALJJyrDRlN30bgFwcrAKibf_LW_wCseUsVmDnKzQr9fLFYSJjAlHeppzfG4lmJZZ3kpgT1B-7Z_uMwKWsIcqV45uq1ReM9rzTN7YUGQR27Akg_GfloNVQuWDdDi7PccWo3bChqZUfI3pPzpB_w72HS5RifeVhnlTRoYogA_bWCRGm7uPyiJr0J_LbwFZ8ebzgpq9bbS_Nf0RMtTKZMkKECEhE_Tbmh3yMyCqwy2FTu8Qjhj4jIKvaHbx-1SIK_c1", "https://lh3.googleusercontent.com/aida/ALJJyrDrcvzT282H4sIFv51XSKr-y4ijSZ6c6Sr84CbxXRv__QSThBBhDREae0KaCyD8oCoeXB0f5cJQGvujI3GMSnjVh4hIoHifss_B_6wTmjYrEYJlTPu4TshBy1wjpidCn19hIuiaTZ-nHygMFRjN5vS0JWl94m3Dq-1qsved9OhEOBlPeHqzpy7hEEjezThBiu3wZ0N8f0mgcu0GuEpzIFReBas0FDZjAvFGqK_YFOPyhL7kiot6c9YTUH1x", "https://lh3.googleusercontent.com/aida/ALJJyrBWBwII9VMtQOp2GBWfq1E9NeuuKmQq5TOHlWE2fri5yAcUoLfEVjrh6kE2GKI2P5tEkmjEX5AOkY4s0FnL1nMjqfRfRxBO2ZwKSYfNam3iYDi3z7CEMNUpEHB2_HNkmYJ9cfm31YwT9qVPgMuqeSyoJog_2FeY2uVsymh32Paijrv9b3TCYS4s4yl6uXmglQrlMgWz3U1hsuUmJs214Axq2VnYkIYHGkW09sbPdSpyNuqHX2te19SYxQNWjA"], intro: "Cân bằng giữa khám phá đồi chè xanh mướt, nghỉ dưỡng villa rừng thông và ẩm thực chợ đêm.", places: "Đồi chè Cầu Đất, Vườn dâu tây, Hồ Xuân Hương, Chợ đêm Đà Lạt.", menu: "Lẩu gà lá é, buffet sáng tại villa và bữa cơm gia đình.", hotel: "Villa gỗ rừng thông tiêu chuẩn 3 sao (minh họa).", transport: "Xe du lịch 16 chỗ đưa đón suốt tuyến.", itinerary: ["Ngày 1 (09:00) – Nhận phòng, Hồ Xuân Hương & Vườn dâu.", "Ngày 1 (18:30) – Thưởng thức lẩu gà lá é, dạo Chợ đêm.", "Ngày 2 (06:00) – Đón bình minh Đồi chè Cầu Đất.", "Ngày 2 (11:30) – Ăn trưa, mua đặc sản, trả khách."], included: "1 đêm villa, 3 bữa chính + 1 bữa sáng, vé tham quan, hướng dẫn viên.", excluded: "Chi phí cá nhân, vé máy bay/xe khách đến Đà Lạt." },
+      { id: 3, title: "Tour 3: Đà Lạt 3 ngày 2 đêm", duration: "3d", durationLabel: "3 ngày 2 đêm", price: 1990000, priceText: "1.990.000 VNĐ/người (Minh họa)", type: "nghi-duong", cover: "https://lh3.googleusercontent.com/aida/ALJJyrA_I4IXSms59TgFzifF9J9S8epA99fLVEkpXivust0cipugAwlztUav3vYp4wN9sy05136Wk7E_4OEg_sywK5EkY0IdDTs-5RLJQAL6-WLKoHGUjO0YRXXGzSp3-46ky6MGbhqDrUEymrJtWta4y-gUTOtBsxOL_uSxGR6SUJAMZxPbmvHqoqK1IRU4PA2w-5YZKY1FUnWZ0r87lfMf0AT2f_ShMFasARxELxfdV2FyP4Q4yiYsxbNI_r7ew_4", gallery: ["https://lh3.googleusercontent.com/aida/ALJJyrA_I4IXSms59TgFzifF9J9S8epA99fLVEkpXivust0cipugAwlztUav3vYp4wN9sy05136Wk7E_4OEg_sywK5EkY0IdDTs-5RLJQAL6-WLKoHGUjO0YRXXGzSp3-46ky6MGbhqDrUEymrJtWta4y-gUTOtBsxOL_uSxGR6SUJAMZxPbmvHqoqK1IRU4PA2w-5YZKY1FUnWZ0r87lfMf0AT2f_ShMFasARxELxfdV2FyP4Q4yiYsxbNI_r7ew_4", "https://lh3.googleusercontent.com/aida/ALJJyrANzRe6jIqLepwKBShk-alIXR5El2I_Ai5EOAPx27X6MPHStPi_3cQvYq54ekcxGxolaoQSZgOAKX9Fp_fTNE6TNeh-HQtWpkmBNt6qAwA7GIc1V839Qeq82qGHrqFnmuzJ5nHGkuRlwUU7nBnt3WhaHF7Z_ewiOAAI2ixXmDn81z52ecc5DVSAvQTLP2uVjWp9FwZbXP8VGhEdzxuL0wc4wq66EjJ91HxRvB7RPknwZY2xM_1qvvMoutdejA", "https://lh3.googleusercontent.com/aida/ALJJyrAXy3EbwIgP_ZpQjcRS1Ymj7hJAeV7khxGN8b3i8sY9Yq1RmpnQkUH8wh-suoxeY1No09hRbtHTGtV55KNQGIdzaEaRUYS42P15oa5iVuDl5U0x7uFz7phMyz4we84PU8WWRBCIY9jRr79bxVtFqmR73IfzTWXqPMX2e37K0G8eCQCs4Fjzfr5IFPNmrzPL02mslulyt3RKRgNT3EKWgU3nzivqTRj1-abebFUPCwlYGODhnfQyASlKsg", "https://lh3.googleusercontent.com/aida/ALJJyrDvNbQQJBsuUMZDtbRDJT7WT0W2TOqzlM8sRpnbxsNj4cPT4wVGtwIfwMBex7FX48t58XhTq6StTyQjikzwYOhnj4JAhihzQ6eRooA8LsFbWrPv5x6Mo2dL3Ds1Cg1hoVrmRLxToB-tt8c7TYHINsLC5-SNN9DaBf1FAc4wYM9bilIQ4KjwruP_BVjny-5WkJNyY_3Sn3sfbVdXnWFB6wtY7TeVJVL1GuhXLL7x_DrYULUI-4czu7VB"], intro: "Chuyến đi trọn vẹn khám phá từ đỉnh núi Langbiang, Thung lũng Tình Yêu đến trải nghiệm cắm trại.", places: "Núi Langbiang, Thung lũng Tình Yêu, Đồi Thiên Phúc Đức, Ga Đà Lạt.", menu: "Bánh căn sáng, tiệc nướng BBQ rừng thông, cơm lam gà nướng.", hotel: "Khách sạn trung tâm 3-4 sao hoặc glamping rừng thông (minh họa).", transport: "Xe du lịch 16 chỗ + xe Jeep lên đỉnh Langbiang.", itinerary: ["Ngày 1 – Ga Đà Lạt & Thung lũng Tình Yêu.", "Ngày 2 – Chinh phục Langbiang, tối tiệc BBQ & acoustic.", "Ngày 3 – Cà phê đồi thông, mua đặc sản, tiễn khách."], included: "2 đêm lưu trú, 5 bữa chính + 2 bữa sáng, xe Jeep Langbiang.", excluded: "Chi phí cá nhân ngoài chương trình." },
+      { id: 4, title: "Tour 4: Tour săn mây Đà Lạt", duration: "1d", durationLabel: "Sáng sớm", price: 350000, priceText: "350.000 VNĐ/người (Minh họa)", type: "san-may", cover: "https://lh3.googleusercontent.com/aida/ALJJyrDwiAoG8UuxrluRHHey6yNIgylGKqdayXqnDrJfTCBWMcEV7xj06UQGrrvthDPhK7ye_5sQmb4snl6fvMU9bnySrkQXFyPuu63Jp9m0HLcz-dnCZ-Putkvc3Hmcyp6VahNtqHucZ2xD5GwQhVPrJzI2REFNs899SeEgl2D1r-jHDpm9fWhkNVenizLnK_Sv85IRzRUjPuf42V7eFX2iB5xoxUorGLQnBH52FGRhFKGkazwxfQ-zDorxr2hfYRIZ", gallery: ["https://lh3.googleusercontent.com/aida/ALJJyrDwiAoG8UuxrluRHHey6yNIgylGKqdayXqnDrJfTCBWMcEV7xj06UQGrrvthDPhK7ye_5sQmb4snl6fvMU9bnySrkQXFyPuu63Jp9m0HLcz-dnCZ-Putkvc3Hmcyp6VahNtqHucZ2xD5GwQhVPrJzI2REFNs899SeEgl2D1r-jHDpm9fWhkNVenizLnK_Sv85IRzRUjPuf42V7eFX2iB5xoxUorGLQnBH52FGRhFKGkazwxfQ-zDorxr2hfYRIZ", "https://lh3.googleusercontent.com/aida/ALJJyrB1DWy0wYWBTn6iqEzjBL6rb5BmyEHkz7JVH1xjYzZocnbi2o4lvHESaTrHQ9uL0XBYVZ5ypZEPjacGxY_-yrN-i7ash4TMypiUDYlu4wUhc7D3L0po8vWbjnSCbkgYZoXpvWyJu3UVfkesrh2R3n54tXIT_BMLia9yRKDE4iPv00O3DcMqmqQBVtKvVjvCdA0P9_xQaYyH-ZMvZSIRjHfQErJaE_eN_cl71pbW2vS8QSA0H77MLhw4bAh_", "https://lh3.googleusercontent.com/aida/ALJJyrA3HGVnDPZYCcnuieiGReFDpFkmqForp1Y5MCvFcUWw2dDo4kiMstEjtJldqik3RmoXrxMZuJ6EQFD-QehoEwmlUn4jSLpvFkGHoUAWVuRro5cX2J6mukHrdvSh5XixYhogsaqzAe37CWMHxMi4y_YAh0l5Y_M1cPgmF86NPvID1CRhF00sdTmXialDRrEphitrKi-5HVc-zZOZJ-3AwxzJ00iSaEOpArzjSTN4457hb-9FOxfsOzBEkw", "https://lh3.googleusercontent.com/aida/ALJJyrDRlN30bgFwcrAKibf_LW_wCseUsVmDnKzQr9fLFYSJjAlHeppzfG4lmJZZ3kpgT1B-7Z_uMwKWsIcqV45uq1ReM9rzTN7YUGQR27Akg_GfloNVQuWDdDi7PccWo3bChqZUfI3pPzpB_w72HS5RifeVhnlTRoYogA_bWCRGm7uPyiJr0J_LbwFZ8ebzgpq9bbS_Nf0RMtTKZMkKECEhE_Tbmh3yMyCqwy2FTu8Qjhj4jIKvaHbx-1SIK_c1"], intro: "Khởi hành từ rạng đông để chạm vào biển mây bồng bềnh và thưởng thức cà phê nóng giữa đồi thông.", places: "Cầu gỗ săn mây Cầu Đất, Đồi thông bình minh, Quán cà phê săn mây.", menu: "1 ly cà phê nóng/trà gừng và bánh ngọt sáng.", hotel: "Không áp dụng (Tour sáng sớm).", transport: "Xe 7–16 chỗ đón tận khách sạn lúc 04:30.", itinerary: ["04:30 – Xe đón tại trung tâm Đà Lạt.", "05:15 – Đón bình minh tại điểm săn mây Cầu Đất.", "06:45 – Dạo đồi thông và chụp ảnh.", "07:30 – Thưởng thức cà phê nóng, 08:30 về khách sạn."], included: "Xe đưa đón tận nơi, vé điểm săn mây, 1 phần nước uống nóng.", excluded: "Bữa trưa và chi phí phát sinh cá nhân." }
+    ];
+
+    function navigateTo(pageId, opts = {}) {
+      document.querySelectorAll('.page-panel').forEach(p => p.classList.add('hidden'));
+      const target = document.getElementById('page-' + pageId);
+      if (target) target.classList.remove('hidden');
+
+      document.querySelectorAll('.nav-link').forEach(btn => {
+        const active = btn.dataset.nav === pageId;
+        btn.classList.toggle('text-light-primary', active);
+        btn.classList.toggle('border-b-2', active);
+        btn.classList.toggle('border-light-primary', active);
+        btn.classList.toggle('text-light-on-surface', !active);
+      });
+
+      document.getElementById('mobile-menu').classList.add('hidden');
+      if (opts.tourId) {
+        const sel = document.getElementById('bk-tour');
+        if (sel) { sel.value = String(opts.tourId); updateSummary(); }
+      }
+      if (opts.section) {
+        setTimeout(() => {
+          const el = document.getElementById(opts.section);
+          if (el) el.scrollIntoView({ behavior: 'smooth' });
+        }, 50);
+      } else {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    document.querySelectorAll('[data-nav]').forEach(el => {
+      el.addEventListener('click', () => navigateTo(el.dataset.nav, { section: el.dataset.section, tourId: el.dataset.tourId }));
+    });
+
+    // Render Home Places (6) & Explore Places (10)
+    function renderPlaces(containerId, list) {
+      const container = document.getElementById(containerId);
+      if (!container) return;
+      container.innerHTML = list.map((p, idx) => `
+        <article class="group bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant shadow-sm flex flex-col h-full">
+          <div class="aspect-[4/3] overflow-hidden"><img src="${p.imgs[0]}" alt="${p.name}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-zoom"></div>
+          <div class="p-gutter-lg flex flex-col flex-1 gap-gutter-xs">
+            <h3 class="font-title text-title-lg">${p.name}</h3>
+            <p class="font-label text-label-sm text-light-secondary">${p.address}</p>
+            <p class="font-body text-body-md text-light-on-surface-variant flex-1">${p.desc}</p>
+            <button type="button" data-place-idx="${places.indexOf(p)}" class="place-detail-btn self-start mt-gutter-xs inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline cursor-pointer">
+              <span>Xem chi tiết</span><span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+    renderPlaces('home-places-grid', places.slice(0, 6));
+    renderPlaces('explore-places-grid', places);
+
+    // Render Home Tours
+    document.getElementById('home-tours-grid').innerHTML = tours.map(t => `
+      <article class="bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant shadow-sm flex flex-col h-full">
+        <div class="aspect-[4/3] overflow-hidden relative">
+          <img src="${t.cover}" alt="${t.title}" loading="lazy" class="w-full h-full object-cover">
+          <span class="absolute top-gutter-sm left-gutter-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest/95 text-light-primary font-label text-label-sm">${t.durationLabel}</span>
+        </div>
+        <div class="p-gutter-lg flex flex-col flex-1 gap-gutter-sm">
+          <h3 class="font-title text-title-lg">${t.title}</h3>
+          <p class="font-mono text-mono-md text-light-primary tabular-nums">${t.priceText}</p>
+          <p class="font-body text-body-md text-light-on-surface-variant flex-1">${t.intro}</p>
+          <div class="flex items-center gap-gutter-sm pt-gutter-sm">
+            <button type="button" data-tour-id="${t.id}" class="open-tour-btn flex-1 px-gutter-sm py-gutter-sm rounded-full border border-light-outline-variant font-label text-label-md hover:bg-light-surface-variant cursor-pointer">Xem chi tiết</button>
+            <button type="button" data-book-tour="${t.id}" class="book-now-btn flex-1 px-gutter-sm py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container cursor-pointer">Đặt tour</button>
+          </div>
+        </div>
+      </article>
+    `).join('');
+
+    // Render Filterable Tours
+    function renderTours(list) {
+      const grid = document.getElementById('tours-grid');
+      if (!list.length) {
+        grid.innerHTML = `<div class="col-span-full bg-light-surface-container-lowest rounded-xl p-gutter-xl text-center border border-light-outline-variant"><p class="font-title text-title-lg">Không tìm thấy tour phù hợp bộ lọc</p></div>`;
+        return;
+      }
+      grid.innerHTML = list.map(t => `
+        <article class="bg-light-surface-container-lowest rounded-xl overflow-hidden border border-light-outline-variant shadow-sm flex flex-col">
+          <div class="aspect-[16/9] overflow-hidden relative">
+            <img src="${t.cover}" alt="${t.title}" loading="lazy" class="w-full h-full object-cover">
+            <span class="absolute top-gutter-md left-gutter-md px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest/95 text-light-primary font-label text-label-md">${t.durationLabel}</span>
+          </div>
+          <div class="p-gutter-lg flex flex-col flex-1 gap-gutter-md">
+            <div><h2 class="font-headline text-headline-md">${t.title}</h2><p class="font-mono text-mono-md text-light-primary tabular-nums mt-gutter-xs">${t.priceText}</p></div>
+            <p class="font-body text-body-md text-light-on-surface-variant flex-1">${t.intro}</p>
+            <div class="grid grid-cols-4 gap-gutter-xs">${t.gallery.map(img => `<img src="${img}" alt="${t.title}" loading="lazy" class="w-full aspect-[4/3] object-cover rounded-sm">`).join('')}</div>
+            <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+              <button type="button" data-tour-id="${t.id}" class="open-tour-btn flex-1 px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-variant cursor-pointer">Xem chi tiết tour</button>
+              <button type="button" data-book-tour="${t.id}" class="book-now-btn flex-1 px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container cursor-pointer">ĐẶT TOUR NGAY</button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+    renderTours(tours);
+
+    function applyFilters() {
+      const q = document.getElementById('search-input').value.trim().toLowerCase();
+      const dur = document.getElementById('filter-duration').value;
+      const price = document.getElementById('filter-price').value;
+      const type = document.getElementById('filter-type').value;
+      renderTours(tours.filter(t => {
+        const matchQ = !q || t.title.toLowerCase().includes(q) || t.intro.toLowerCase().includes(q) || t.places.toLowerCase().includes(q);
+        const matchDur = dur === 'all' || t.duration === dur;
+        const matchType = type === 'all' || t.type === type;
+        const matchPrice = price === 'all' || (price === 'under500' && t.price < 500000) || (price === '500to1500' && t.price >= 500000 && t.price <= 1500000) || (price === 'over1500' && t.price > 1500000);
+        return matchQ && matchDur && matchType && matchPrice;
+      }));
+    }
+    ['search-input', 'filter-duration', 'filter-price', 'filter-type'].forEach(id => {
+      document.getElementById(id).addEventListener('input', applyFilters);
+      document.getElementById(id).addEventListener('change', applyFilters);
+    });
+
+    // Global click delegation for place modal, tour modal, book now
+    let activeTourId = 1;
+    document.addEventListener('click', (e) => {
+      const pBtn = e.target.closest('.place-detail-btn');
+      if (pBtn) {
+        const p = places[Number(pBtn.dataset.placeIdx)];
+        document.getElementById('pm-title').textContent = p.name;
+        document.getElementById('pm-address').textContent = p.address;
+        document.getElementById('pm-time').textContent = p.time;
+        document.getElementById('pm-desc').textContent = p.desc;
+        document.getElementById('pm-activities').textContent = p.activities;
+        document.getElementById('pm-gallery').innerHTML = p.imgs.map(src => `<img src="${src}" alt="${p.name}" class="w-full aspect-[4/3] object-cover rounded-md">`).join('');
+        document.getElementById('place-modal').classList.remove('hidden');
+      }
+      const tBtn = e.target.closest('.open-tour-btn');
+      if (tBtn) {
+        const t = tours.find(x => x.id === Number(tBtn.dataset.tourId));
+        if (!t) return;
+        activeTourId = t.id;
+        document.getElementById('tm-title').textContent = t.title;
+        document.getElementById('tm-price').textContent = t.priceText;
+        document.getElementById('tm-gallery').innerHTML = t.gallery.map(img => `<img src="${img}" alt="${t.title}" class="w-full aspect-[4/3] object-cover rounded-md">`).join('');
+        document.getElementById('tm-intro').textContent = t.intro;
+        document.getElementById('tm-places').textContent = t.places;
+        document.getElementById('tm-menu').textContent = t.menu;
+        document.getElementById('tm-hotel').textContent = t.hotel;
+        document.getElementById('tm-transport').textContent = t.transport;
+        document.getElementById('tm-itinerary').innerHTML = t.itinerary.map(item => `<li>${item}</li>`).join('');
+        document.getElementById('tm-included').textContent = t.included;
+        document.getElementById('tm-excluded').textContent = t.excluded;
+        document.getElementById('tour-modal').classList.remove('hidden');
+      }
+      const bBtn = e.target.closest('.book-now-btn');
+      if (bBtn) {
+        navigateTo('dat-tour', { tourId: Number(bBtn.dataset.bookTour) });
+      }
+    });
+
+    document.getElementById('tm-book-btn').addEventListener('click', () => {
+      document.getElementById('tour-modal').classList.add('hidden');
+      navigateTo('dat-tour', { tourId: activeTourId });
+    });
+
+    // Modals close
+    ['lightbox', 'place-modal', 'tour-modal'].forEach(id => {
+      const m = document.getElementById(id);
+      m.addEventListener('click', (e) => { if (e.target === m) m.classList.add('hidden'); });
+    });
+    document.getElementById('lightbox-close').addEventListener('click', () => document.getElementById('lightbox').classList.add('hidden'));
+    document.getElementById('pm-close').addEventListener('click', () => document.getElementById('place-modal').classList.add('hidden'));
+    document.getElementById('tm-close').addEventListener('click', () => document.getElementById('tour-modal').classList.add('hidden'));
+
+    // Gallery Lightbox
+    document.querySelectorAll('.gallery-item').forEach(item => {
+      item.addEventListener('click', () => {
+        const img = item.querySelector('img');
+        document.getElementById('lightbox-img').src = img.src;
+        document.getElementById('lightbox-img').alt = img.alt;
+        document.getElementById('lightbox-caption').textContent = item.dataset.caption || img.alt;
+        document.getElementById('lightbox').classList.remove('hidden');
+      });
+    });
+
+    // Booking calculator & forms
+    const tourSel = document.getElementById('bk-tour');
+    const guestsInp = document.getElementById('bk-guests');
+    function updateSummary() {
+      const opt = tourSel.options[tourSel.selectedIndex];
+      const price = Number(opt.dataset.price || 0);
+      const guests = Math.max(1, Number(guestsInp.value || 1));
+      document.getElementById('sum-tour').textContent = opt.dataset.name;
+      document.getElementById('sum-unit').textContent = price.toLocaleString('vi-VN') + ' VNĐ';
+      document.getElementById('sum-guests').textContent = guests + ' khách';
+      document.getElementById('sum-total').textContent = (price * guests).toLocaleString('vi-VN') + ' VNĐ';
+    }
+    tourSel.addEventListener('change', updateSummary);
+    guestsInp.addEventListener('input', updateSummary);
+    updateSummary();
+
+    document.getElementById('booking-form').addEventListener('submit', (e) => { e.preventDefault(); document.getElementById('bk-alert').classList.remove('hidden'); });
+    document.getElementById('contact-form').addEventListener('submit', (e) => { e.preventDefault(); document.getElementById('ct-alert').classList.remove('hidden'); });
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
+  </script>
+
+
+</body></html>
